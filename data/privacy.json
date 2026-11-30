@@ -1,7 +1,7 @@
 {
   "neuralcanvas": "Stays on your machine. No network, no account.",
   "vectorstudio": "Stays on your machine. No network requests, no account.",
-  "nodaysrammar": "Your text is checked on your device and never sent to a server. Preferences use Chrome Sync.",
+  "nodaysrammar": "With your own DeepSeek key, the text you check goes to DeepSeek; the key stays in this browser profile. Without a key, or if DeepSeek fails, a local checker runs instead. No telemetry. Preferences use Chrome Sync.",
   "ai-rules-builder": "Runs in your browser. Saved configs stay in localStorage, and share links carry the config in the URL. No account, no tracking.",
   "f1-telemetry-pro": "Runs in your browser and fetches public race data from OpenF1. No account, no tracking.",
   "browser-linux": "History and cookies stay local, with no application telemetry. The optional page assistant sends page data to TypeSafe Jev or Claude only when you click.",

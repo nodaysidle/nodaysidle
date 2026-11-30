@@ -91,9 +91,9 @@
       "repo": "nodaysidle/nodaysrammar",
       "kind": "download",
       "demo": null,
-      "description": "Private, on-device grammar and spell checker for English, Italian, and Slovenian.",
+      "description": "Multilingual grammar and spell checker for English, Italian, and Slovenian: DeepSeek with your own API key, local checker as fallback.",
       "platform": "Chrome",
-      "privacyClass": "LOCAL",
+      "privacyClass": "KEYS",
       "telemetry": false,
       "order": 8
     },
