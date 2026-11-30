@@ -21,7 +21,7 @@
       "demo": null,
       "description": "A quiet, native browser for Omarchy (Arch, Wayland, Hyprland), on Qt 6 and QtWebEngine (Chromium).",
       "platform": "Linux",
-      "privacyClass": "LOCAL",
+      "privacyClass": "KEYS",
       "telemetry": false,
       "order": 2
     },
