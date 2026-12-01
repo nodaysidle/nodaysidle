@@ -26,7 +26,7 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.2.4](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.2.4) | 2026‑12‑01 | 0 | Linux | - |
+| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.1](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1) | 2026‑12‑01 | 0 | Linux | - |
 | [nodaysrammar](https://nodaysidle-apps.vercel.app/apps/nodaysrammar/) | [v1.1.1](https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.1) | 2026‑11‑30 | 1 | Chrome | - |
 | [Kureksistant](https://nodaysidle-apps.vercel.app/apps/kurek/) | [v0.2.6](https://github.com/nodaysidle/kureksistant/releases/tag/v0.2.6) | 2026‑11‑28 | 3 | Linux | - |
 | [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.4.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.4.0) | 2026‑11‑25 | 6 | Linux | - |
@@ -127,7 +127,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [pocket-drafts](https://github.com/nodaysidle/pocket-drafts) | Swift | Native macOS menu bar app for fast, private note capture. |
 | [Portfolio](https://github.com/nodaysidle/Portfolio) | JavaScript | Editorial static portfolio—build-time HTML, real GitHub artwork, Vercel deploy. |
 | [reverseuno](https://github.com/nodaysidle/reverseuno) | C++ | Push-to-talk dictation for Omarchy / Hyprland. Hold F8, speak, release; the text lands at your cursor. |
-| [scratch-pad](https://github.com/nodaysidle/scratch-pad) | TypeScript | One always-available note for Arch Linux and Hyprland: Tauri 2, follows the Omarchy theme and terminal font live, autosaves, no network. |
+| [scratch-pad](https://github.com/nodaysidle/scratch-pad) | C++ | One always-available note for Arch Linux and Hyprland: Tauri 2, follows the Omarchy theme and terminal font live, autosaves, no network. |
 | [scribeflowpro](https://github.com/nodaysidle/scribeflowpro) | Swift | Native macOS speech-to-text transcription app. |
 | [skill-gallery](https://github.com/nodaysidle/skill-gallery) | JavaScript | Static gallery of 119 awesome-llm-apps agent templates. Zero build step. |
 | [small-count](https://github.com/nodaysidle/small-count) | Swift | Private local-only tally counter for the macOS menu bar. |
