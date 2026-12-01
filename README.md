@@ -26,7 +26,7 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.2.3](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.2.3) | 2026‑12‑01 | 0 | Linux | - |
+| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.2.4](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.2.4) | 2026‑12‑01 | 0 | Linux | - |
 | [nodaysrammar](https://nodaysidle-apps.vercel.app/apps/nodaysrammar/) | [v1.1.1](https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.1) | 2026‑11‑30 | 1 | Chrome | - |
 | [Kureksistant](https://nodaysidle-apps.vercel.app/apps/kurek/) | [v0.2.6](https://github.com/nodaysidle/kureksistant/releases/tag/v0.2.6) | 2026‑11‑28 | 3 | Linux | - |
 | [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.4.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.4.0) | 2026‑11‑25 | 6 | Linux | - |
