@@ -1,4 +1,5 @@
 {
+  "synapse-notes": "Recordings and notes are stored in the app's own Supabase project. Speech goes to Mistral, the write-up to DeepSeek, questions to Anthropic, and pictures and search vectors to OpenRouter, with the keys held on that backend, never in the app. No account, no telemetry.",
   "neuralcanvas": "Stays on your machine. No network, no account.",
   "vectorstudio": "Stays on your machine. No network requests, no account.",
   "nodaysrammar": "With your own DeepSeek key, the text you check goes to DeepSeek; the key stays in this browser profile. Without a key, or if DeepSeek fails, a local checker runs instead. No telemetry. Preferences use Chrome Sync.",
@@ -7,7 +8,6 @@
   "browser-linux": "History, cookies and saved passwords stay local, with no telemetry. The optional Ask this page and Scam check panels send page text to DeepSeek or TypeSafe, using your own keys, only when you ask.",
   "sonora": "Your library stays local, with no account or telemetry. Spotify, YouTube Music and LRCLIB connect directly from your machine.",
   "cascade": "Your idea goes to TypeSafe Jev and DeepSeek using your own keys, which stay in memory. No account, no telemetry. The rest runs locally.",
-  "whisperbar": "Your voice goes to Deepgram or OpenRouter, and refinement text to OpenRouter, using your own keys in the macOS Keychain. Transcript history stays local.",
   "kurek": "Cloud-based, using your own keys. Voice goes to OpenRouter or Deepgram when their keys are set, requests to DeepSeek, spoken replies to xAI and screen captures to Gemini. Speech-to-text falls back to local, and the camera watcher runs on this machine.",
   "scratch-pad": "Stays on your machine. No network access, no account, no telemetry. The note is stored locally."
 }

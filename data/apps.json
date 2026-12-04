@@ -1,6 +1,20 @@
 {
   "apps": [
     {
+      "id": "synapse-notes",
+      "name": "Synapse Notes",
+      "repo": "nodaysidle/synapse-notes",
+      "kind": "download",
+      "demo": null,
+      "page": "https://github.com/nodaysidle/synapse-notes",
+      "description": "A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions.",
+      "platform": "Android",
+      "privacyClass": "KEYS",
+      "telemetry": false,
+      "flagship": true,
+      "order": 1
+    },
+    {
       "id": "kurek",
       "name": "Kureksistant",
       "repo": "nodaysidle/kureksistant",
@@ -10,8 +24,7 @@
       "platform": "Linux",
       "privacyClass": "KEYS",
       "telemetry": false,
-      "flagship": true,
-      "order": 1
+      "order": 2
     },
     {
       "id": "browser-linux",
@@ -23,7 +36,7 @@
       "platform": "Linux",
       "privacyClass": "KEYS",
       "telemetry": false,
-      "order": 2
+      "order": 3
     },
     {
       "id": "scratch-pad",
@@ -35,7 +48,7 @@
       "platform": "Linux",
       "privacyClass": "LOCAL",
       "telemetry": false,
-      "order": 3
+      "order": 4
     },
     {
       "id": "neuralcanvas",
@@ -47,7 +60,7 @@
       "platform": "Linux",
       "privacyClass": "LOCAL",
       "telemetry": false,
-      "order": 4
+      "order": 5
     },
     {
       "id": "vectorstudio",
@@ -59,7 +72,7 @@
       "platform": "Linux",
       "privacyClass": "LOCAL",
       "telemetry": false,
-      "order": 5
+      "order": 6
     },
     {
       "id": "sonora",
@@ -71,7 +84,7 @@
       "platform": "Linux · macOS",
       "privacyClass": "LOCAL",
       "telemetry": false,
-      "order": 6
+      "order": 7
     },
     {
       "id": "cascade",
@@ -83,7 +96,7 @@
       "platform": "Linux · macOS",
       "privacyClass": "KEYS",
       "telemetry": false,
-      "order": 7
+      "order": 8
     },
     {
       "id": "nodaysrammar",
@@ -93,18 +106,6 @@
       "demo": null,
       "description": "Multilingual grammar and spell checker for English, Italian, and Slovenian: DeepSeek with your own API key, local checker as fallback.",
       "platform": "Chrome",
-      "privacyClass": "KEYS",
-      "telemetry": false,
-      "order": 8
-    },
-    {
-      "id": "whisperbar",
-      "name": "WhisperBar",
-      "repo": "nodaysidle/whisper-bar",
-      "kind": "download",
-      "demo": null,
-      "description": "Native, privacy-first macOS menu bar dictation with real-time streaming.",
-      "platform": "macOS",
       "privacyClass": "KEYS",
       "telemetry": false,
       "order": 9
@@ -119,7 +120,7 @@
       "platform": "Web",
       "privacyClass": "PUBLIC",
       "telemetry": false,
-      "order": 10
+      "order": 11
     },
     {
       "id": "ai-rules-builder",
@@ -131,7 +132,7 @@
       "platform": "Web",
       "privacyClass": "PUBLIC",
       "telemetry": false,
-      "order": 11
+      "order": 12
     }
   ]
 }

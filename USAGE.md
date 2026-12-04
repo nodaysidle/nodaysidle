@@ -28,6 +28,7 @@ silently dropped. A release older than 60 days is tagged dormant, not deleted.
 | `repo` | `owner/repo`, used for the Releases API and code links |
 | `kind` | `download` or `web` |
 | `demo` | Live demo URL, or null |
+| `page` | Optional link for the app name, for an app with no page on the apps site |
 | `description` | One line, shown in the detail table |
 | `platform` | Short platform line for the ledger |
 | `privacyClass` | `LOCAL`, `KEYS`, or `PUBLIC`, matching the repo README |

@@ -184,7 +184,8 @@ async function buildRow(app, site) {
   const gap = releasedAt ? gapDays(releasedAt) : null;
   const demo = await demoCheck(app.demo);
   const dormant = gap !== null && gap > 60;
-  const page = `${profile.site}/apps/${app.id}/`;
+  // An app without a page on the apps site names its own, such as its repository.
+  const page = app.page ?? `${profile.site}/apps/${app.id}/`;
   if (!privacy[app.id]) warn(`No privacy line for ${app.id}: add one to data/privacy.json.`);
 
   return {
@@ -278,7 +279,7 @@ ${themedImage('flagship', alt)}
 
 ${row.app.description}
 
-${link('Repository', repoUrl)} · ${link('App page', row.page)}`;
+${link('Repository', repoUrl)}${row.page === repoUrl ? '' : ` · ${link('App page', row.page)}`}`;
 }
 
 const contractLink = (label, file) => `[\`${label}\`](contracts/${file}.md)`;
