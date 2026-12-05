@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 72 public repositories · 11 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 72 public repositories · 12 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
 ## Flagship: Synapse Notes
@@ -26,6 +26,7 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
+| [Kuraoke Kami](https://github.com/nodaysidle/kurakami) | [v0.1.0](https://github.com/nodaysidle/kurakami/releases/tag/v0.1.0) | 2026‑12‑05 | 0 | Linux | - |
 | [Synapse Notes](https://github.com/nodaysidle/synapse-notes) | [v0.5.2](https://github.com/nodaysidle/synapse-notes/releases/tag/v0.5.2) | 2026‑12‑05 | 0 | Android | - |
 | [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.5.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.5.0) | 2026‑12‑03 | 2 | Linux | - |
 | [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.1](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1) | 2026‑12‑01 | 4 | Linux | - |
@@ -42,10 +43,11 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 Each app appears once, in the class its repository README states.
 
-**LOCAL** stays on your machine (4) · **KEYS** cloud calls with your own keys (5) · **PUBLIC** public data only (2)
+**LOCAL** stays on your machine (5) · **KEYS** cloud calls with your own keys (5) · **PUBLIC** public data only (2)
 
 | Class | App | What it does | What leaves your machine |
 | :--- | :--- | :--- | :--- |
+| LOCAL | [Kuraoke Kami](https://github.com/nodaysidle/kurakami)<br><sub>[Code](https://github.com/nodaysidle/kurakami)</sub> | Offline home karaoke for Omarchy and Hyprland: type a song number and sing big word-by-word lyrics from your own files. | Stays on your machine, with no account and no telemetry. Only the optional lyrics lookups send artist, title and track length to lrclib.net. |
 | LOCAL | [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/)<br><sub>[Code](https://github.com/nodaysidle/scratch-pad)</sub> | One always-available note for Arch Linux and Hyprland, saved as you type. | Stays on your machine. No network access, no account, no telemetry. The note is stored locally. |
 | LOCAL | [NeuralCanvas](https://nodaysidle-apps.vercel.app/apps/neuralcanvas/)<br><sub>[Code](https://github.com/nodaysidle/neural-canvas)</sub> | Sketch an interface by hand and get a clean wireframe, on a GPU canvas for Linux. | Stays on your machine. No network, no account. |
 | LOCAL | [VectorStudio](https://nodaysidle-apps.vercel.app/apps/vectorstudio/)<br><sub>[Code](https://github.com/nodaysidle/no-vector-days)</sub> | A small desktop vector editor for Linux that keeps your work on your machine. | Stays on your machine. No network requests, no account. |

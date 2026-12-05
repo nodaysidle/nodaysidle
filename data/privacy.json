@@ -9,5 +9,6 @@
   "sonora": "Your library stays local, with no account or telemetry. Spotify, YouTube Music and LRCLIB connect directly from your machine.",
   "cascade": "Your idea goes to TypeSafe Jev and DeepSeek using your own keys, which stay in memory. No account, no telemetry. The rest runs locally.",
   "kurek": "Cloud-based, using your own keys. Voice goes to OpenRouter or Deepgram when their keys are set, requests to DeepSeek, spoken replies to xAI and screen captures to Gemini. Speech-to-text falls back to local, and the camera watcher runs on this machine.",
-  "scratch-pad": "Stays on your machine. No network access, no account, no telemetry. The note is stored locally."
+  "scratch-pad": "Stays on your machine. No network access, no account, no telemetry. The note is stored locally.",
+  "kuraoke-kami": "Stays on your machine, with no account and no telemetry. Only the optional lyrics lookups send artist, title and track length to lrclib.net."
 }

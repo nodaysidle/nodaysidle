@@ -111,6 +111,19 @@
       "order": 9
     },
     {
+      "id": "kuraoke-kami",
+      "name": "Kuraoke Kami",
+      "repo": "nodaysidle/kurakami",
+      "kind": "download",
+      "demo": null,
+      "page": "https://github.com/nodaysidle/kurakami",
+      "description": "Offline home karaoke for Omarchy and Hyprland: type a song number and sing big word-by-word lyrics from your own files.",
+      "platform": "Linux",
+      "privacyClass": "LOCAL",
+      "telemetry": false,
+      "order": 10
+    },
+    {
       "id": "f1-telemetry-pro",
       "name": "F1 Telemetry Pro",
       "repo": "nodaysidle/F1-nodaysidle",
