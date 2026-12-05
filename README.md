@@ -80,7 +80,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [excalidays](https://github.com/nodaysidle/excalidays) | Swift | Local-first native macOS Excalidraw document app |
 | [F1-nodaysidle](https://github.com/nodaysidle/F1-nodaysidle) | TypeScript | Client-side F1 telemetry analysis and session replay on real OpenF1 data: 4-driver lap overlays, track delta maps, lift &amp; coast detection, 60 FPS scrubbing. |
 | [holdkey](https://github.com/nodaysidle/holdkey) | Rust | Global Wayland press/release &amp; push-to-talk broker over D-Bus for Hyprland, KDE, and GNOME. PipeWire mute &amp; AI voice dispatch. |
-| [kurakami](https://github.com/nodaysidle/kurakami) | Python | Offline home karaoke machine for Omarchy / Hyprland |
+| [kurakami](https://github.com/nodaysidle/kurakami) | Python | Offline home karaoke machine for Omarchy / Hyprland: type a song number, sing word-by-word lyrics from your own files |
 | [kureksistant](https://github.com/nodaysidle/kureksistant) | Python | Headless voice assistant daemon for Arch Linux \(Hyprland\): middle-click C trigger, Kurek Remote Android pairing over Tailscale, Muse Memory, TypeSafe Jev decisions, your own DeepSeek and xAI keys. |
 | [levele](https://github.com/nodaysidle/levele) | TypeScript | Open-source, Canva-style design studio for the browser: templates, layers, animation, comments, live collaboration, and PNG/PDF/GIF/video export. |
 | [levele-native](https://github.com/nodaysidle/levele-native) | C++ | Native C++17 / Qt Quick 6 layered design studio for Arch Linux and Omarchy |
