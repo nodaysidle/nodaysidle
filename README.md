@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 72 public repositories · 12 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 73 public repositories · 12 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
 ## Flagship: Synapse Notes
@@ -26,7 +26,7 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Kuraoke Kami](https://github.com/nodaysidle/kurakami) | [v0.1.0](https://github.com/nodaysidle/kurakami/releases/tag/v0.1.0) | 2026‑12‑05 | 0 | Linux | - |
+| [Kuraoke Kami](https://github.com/nodaysidle/kurakami) | [v0.2.1](https://github.com/nodaysidle/kurakami/releases/tag/v0.2.1) | 2026‑12‑05 | 0 | Linux | - |
 | [Synapse Notes](https://github.com/nodaysidle/synapse-notes) | [v0.5.2](https://github.com/nodaysidle/synapse-notes/releases/tag/v0.5.2) | 2026‑12‑05 | 0 | Android | - |
 | [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.5.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.5.0) | 2026‑12‑03 | 2 | Linux | - |
 | [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.1](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1) | 2026‑12‑01 | 4 | Linux | - |
@@ -69,7 +69,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 ## Repositories
 
 <details>
-<summary>71 public repositories listed, 1 not shown: 63 own, 8 forks</summary>
+<summary>72 public repositories listed, 1 not shown: 63 own, 9 forks</summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -82,7 +82,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [excalidays](https://github.com/nodaysidle/excalidays) | Swift | Local-first native macOS Excalidraw document app |
 | [F1-nodaysidle](https://github.com/nodaysidle/F1-nodaysidle) | TypeScript | Client-side F1 telemetry analysis and session replay on real OpenF1 data: 4-driver lap overlays, track delta maps, lift &amp; coast detection, 60 FPS scrubbing. |
 | [holdkey](https://github.com/nodaysidle/holdkey) | Rust | Global Wayland press/release &amp; push-to-talk broker over D-Bus for Hyprland, KDE, and GNOME. PipeWire mute &amp; AI voice dispatch. |
-| [kurakami](https://github.com/nodaysidle/kurakami) | Python | Offline home karaoke machine for Omarchy / Hyprland: type a song number, sing word-by-word lyrics from your own files |
+| [kurakami](https://github.com/nodaysidle/kurakami) | C++ | Offline home karaoke machine for Omarchy / Hyprland: type a song number, sing word-by-word lyrics from your own files |
 | [kureksistant](https://github.com/nodaysidle/kureksistant) | Python | Headless voice assistant daemon for Arch Linux \(Hyprland\): middle-click C trigger, Kurek Remote Android pairing over Tailscale, Muse Memory, TypeSafe Jev decisions, your own DeepSeek and xAI keys. |
 | [levele](https://github.com/nodaysidle/levele) | TypeScript | Open-source, Canva-style design studio for the browser: templates, layers, animation, comments, live collaboration, and PNG/PDF/GIF/video export. |
 | [levele-native](https://github.com/nodaysidle/levele-native) | C++ | Native C++17 / Qt Quick 6 layered design studio for Arch Linux and Omarchy |
@@ -137,7 +137,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [synapse-notes](https://github.com/nodaysidle/synapse-notes) | TypeScript | A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions. |
 | [tur-n-ing](https://github.com/nodaysidle/tur-n-ing) | Kotlin | - |
 
-Forks: [awesome-ai-devtools](https://github.com/nodaysidle/awesome-ai-devtools) · [awesome-cursorrules](https://github.com/nodaysidle/awesome-cursorrules) · [Awesome-Design-Tools](https://github.com/nodaysidle/Awesome-Design-Tools) · [awesome-spec-driven-development](https://github.com/nodaysidle/awesome-spec-driven-development) · [awesome-vibe-coding](https://github.com/nodaysidle/awesome-vibe-coding) · [awesome-wgpu](https://github.com/nodaysidle/awesome-wgpu) · [hermes-agent](https://github.com/nodaysidle/hermes-agent) · [hermes-gpt](https://github.com/nodaysidle/hermes-gpt)
+Forks: [awesome-ai-devtools](https://github.com/nodaysidle/awesome-ai-devtools) · [awesome-cursorrules](https://github.com/nodaysidle/awesome-cursorrules) · [Awesome-Design-Tools](https://github.com/nodaysidle/Awesome-Design-Tools) · [awesome-spec-driven-development](https://github.com/nodaysidle/awesome-spec-driven-development) · [awesome-vibe-coding](https://github.com/nodaysidle/awesome-vibe-coding) · [awesome-wgpu](https://github.com/nodaysidle/awesome-wgpu) · [hermes-agent](https://github.com/nodaysidle/hermes-agent) · [hermes-gpt](https://github.com/nodaysidle/hermes-gpt) · [omarchy-pkgs](https://github.com/nodaysidle/omarchy-pkgs)
 
 </details>
 
