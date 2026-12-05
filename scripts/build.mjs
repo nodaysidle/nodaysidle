@@ -208,9 +208,16 @@ for (const app of apps) rows.push(await buildRow(app, site));
 rows.sort((a, b) => (b.releasedAt ? Date.parse(b.releasedAt) : 0) - (a.releasedAt ? Date.parse(a.releasedAt) : 0) || a.app.order - b.app.order);
 
 const repos = await publicRepoCount();
-const index = await repoIndex();
-if (index === null) warn(`repo index: GitHub API unavailable after ${INDEX_ATTEMPTS} attempts, the index renders as UNKNOWN.`);
-else if (repos !== 'UNKNOWN' && index.length !== repos) warn(`repo index lists ${index.length} repositories, the profile reports ${repos}.`);
+const fullIndex = await repoIndex();
+if (fullIndex === null) warn(`repo index: GitHub API unavailable after ${INDEX_ATTEMPTS} attempts, the index renders as UNKNOWN.`);
+else if (repos !== 'UNKNOWN' && fullIndex.length !== repos) warn(`repo index lists ${fullIndex.length} repositories, the profile reports ${repos}.`);
+// Repositories the owner keeps off the page (data/profile.json). They stay counted.
+const hiddenRepos = new Set(profile.hiddenRepos ?? []);
+const index = fullIndex === null ? null : fullIndex.filter((r) => !hiddenRepos.has(r.name));
+const hiddenCount = fullIndex === null ? 0 : fullIndex.length - index.length;
+for (const name of hiddenRepos) {
+  if (fullIndex !== null && !fullIndex.some((r) => r.name === name)) warn(`hiddenRepos names ${name}, which is not a public repository.`);
+}
 const telemetryEndpoints = apps.reduce((sum, app) => sum + (app.telemetry ? 1 : 0), 0);
 const newest = rows.find((row) => row.gap !== null);
 const dayWord = (n) => `${n} day${Number(n) === 1 ? '' : 's'}`;
@@ -320,7 +327,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 
 ## Repositories
 
-${repoIndexBlock(index, repos)}
+${repoIndexBlock(index, repos, hiddenCount)}
 
 ---
 

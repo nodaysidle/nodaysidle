@@ -122,6 +122,11 @@ assert.ok(block.includes('Forks: [upstream]'), 'forks listed separately');
 assert.ok(!block.includes('<img'), 'hostile description neutralised');
 assert.ok(!block.includes('profile reports'), 'no mismatch note when counts agree');
 assert.ok(repoIndexBlock(index, 4).includes('The index lists 3 repositories; the profile reports 4.'), 'count mismatch is stated');
+const shown = repoIndexBlock(index.slice(1), 3, 1);
+assert.ok(shown.includes('2 public repositories listed, 1 not shown: 1 own, 1 fork</summary>'), 'a hidden repository is counted, not silently dropped');
+assert.ok(!shown.includes('[zeta]'), 'a hidden repository is not listed');
+assert.ok(!shown.includes('profile reports'), 'hidden repositories do not count as a mismatch');
+assert.ok(repoIndexBlock(index.slice(1), 5, 1).includes('The index lists 3 repositories; the profile reports 5.'), 'a mismatch counts hidden repositories as found');
 
 const pic = themedImage('drum', 'a "quoted" <alt>');
 assert.ok(pic.includes('srcset="assets/drum-light.svg"') && pic.includes('src="assets/drum.svg"'), 'picture variants');

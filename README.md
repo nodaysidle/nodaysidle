@@ -13,7 +13,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/flagship-light.svg">
-  <img src="assets/flagship.svg" width="100%" alt="Synapse Notes v0.5.1, released 2026-12-05, 0 days ago, class KEYS">
+  <img src="assets/flagship.svg" width="100%" alt="Synapse Notes v0.5.2, released 2026-12-05, 0 days ago, class KEYS">
 </picture>
 
 A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions.
@@ -26,7 +26,7 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Synapse Notes](https://github.com/nodaysidle/synapse-notes) | [v0.5.1](https://github.com/nodaysidle/synapse-notes/releases/tag/v0.5.1) | 2026‑12‑05 | 0 | Android | - |
+| [Synapse Notes](https://github.com/nodaysidle/synapse-notes) | [v0.5.2](https://github.com/nodaysidle/synapse-notes/releases/tag/v0.5.2) | 2026‑12‑05 | 0 | Android | - |
 | [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.5.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.5.0) | 2026‑12‑03 | 2 | Linux | - |
 | [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.1](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1) | 2026‑12‑01 | 4 | Linux | - |
 | [nodaysrammar](https://nodaysidle-apps.vercel.app/apps/nodaysrammar/) | [v1.1.1](https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.1) | 2026‑11‑30 | 5 | Chrome | - |
@@ -67,7 +67,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 ## Repositories
 
 <details>
-<summary>All 72 public repositories: 64 own, 8 forks</summary>
+<summary>71 public repositories listed, 1 not shown: 63 own, 8 forks</summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -132,9 +132,8 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [scribeflowpro](https://github.com/nodaysidle/scribeflowpro) | Swift | Native macOS speech-to-text transcription app. |
 | [skill-gallery](https://github.com/nodaysidle/skill-gallery) | JavaScript | Static gallery of 119 awesome-llm-apps agent templates. Zero build step. |
 | [small-count](https://github.com/nodaysidle/small-count) | Swift | Private local-only tally counter for the macOS menu bar. |
-| [synapse-notes](https://github.com/nodaysidle/synapse-notes) | TypeScript | Voice-first notes with transcription, semantic search, and visual knowledge exploration. |
+| [synapse-notes](https://github.com/nodaysidle/synapse-notes) | TypeScript | A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions. |
 | [tur-n-ing](https://github.com/nodaysidle/tur-n-ing) | Kotlin | - |
-| [whisper-bar](https://github.com/nodaysidle/whisper-bar) | Swift | Native, privacy-first macOS menu bar dictation with Deepgram streaming, OpenRouter refinement, and zero dependencies. |
 
 Forks: [awesome-ai-devtools](https://github.com/nodaysidle/awesome-ai-devtools) · [awesome-cursorrules](https://github.com/nodaysidle/awesome-cursorrules) · [Awesome-Design-Tools](https://github.com/nodaysidle/Awesome-Design-Tools) · [awesome-spec-driven-development](https://github.com/nodaysidle/awesome-spec-driven-development) · [awesome-vibe-coding](https://github.com/nodaysidle/awesome-vibe-coding) · [awesome-wgpu](https://github.com/nodaysidle/awesome-wgpu) · [hermes-agent](https://github.com/nodaysidle/hermes-agent) · [hermes-gpt](https://github.com/nodaysidle/hermes-gpt)
 

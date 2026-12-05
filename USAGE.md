@@ -12,7 +12,9 @@ can go stale. Sources, in order of authority:
 2. The apps site's `data/apps.json`: launch dates for web apps, last-resort fallback.
 3. `data/apps.json` in this repo: the app registry, the only human-maintained facts.
 4. `data/privacy.json`: one verified privacy line per app id.
-5. `data/profile.json`: site URL, GitHub link, contact address.
+5. `data/profile.json`: site URL, GitHub link, contact address, and `hiddenRepos`,
+   the names of public repositories to leave out of the repository index. The index
+   then says how many are not shown.
 
 Anything that cannot be verified renders as UNKNOWN. It is never guessed and never
 silently dropped. A release older than 60 days is tagged dormant, not deleted.

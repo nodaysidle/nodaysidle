@@ -4,5 +4,8 @@
   "site": "https://nodaysidle-apps.vercel.app",
   "appsSource": "https://raw.githubusercontent.com/nodaysidle/nodaysidle-apps/main/data/apps.json",
   "github": "https://github.com/nodaysidle",
-  "email": "nodaysidle@tutanota.de"
+  "email": "nodaysidle@tutanota.de",
+  "hiddenRepos": [
+    "whisper-bar"
+  ]
 }

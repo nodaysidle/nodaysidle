@@ -36,13 +36,18 @@ const byName = (a, b) => a.name.toLowerCase().localeCompare(b.name.toLowerCase()
 
 // index: array of { name, url, description, language, fork, archived }, or null
 // when the GitHub API could not be read.
-export function repoIndexBlock(index, publicRepos) {
+// `hiddenCount` is how many public repositories data/profile.json keeps off the
+// page. They are counted in the summary, so the list never claims to be complete.
+export function repoIndexBlock(index, publicRepos, hiddenCount = 0) {
   if (!Array.isArray(index)) {
     return 'Repository index: UNKNOWN (the GitHub API could not be read).';
   }
   const own = index.filter((r) => !r.fork).sort(byName);
   const forks = index.filter((r) => r.fork).sort(byName);
-  const summary = `All ${plural(index.length, 'public repository', 'public repositories')}: ${own.length} own, ${plural(forks.length, 'fork', 'forks')}`;
+  const counts = `${own.length} own, ${plural(forks.length, 'fork', 'forks')}`;
+  const summary = hiddenCount
+    ? `${plural(index.length, 'public repository', 'public repositories')} listed, ${hiddenCount} not shown: ${counts}`
+    : `All ${plural(index.length, 'public repository', 'public repositories')}: ${counts}`;
   const head = '| Repository | Language | Description |';
   const rule = '| :--- | :--- | :--- |';
   const body = own.map((r) => {
@@ -54,8 +59,9 @@ export function repoIndexBlock(index, publicRepos) {
   const forkLine = forks.length
     ? `\n\nForks: ${forks.map((r) => `[${escapeText(r.name)}](${r.url})`).join(' · ')}`
     : '';
-  const mismatch = publicRepos !== 'UNKNOWN' && index.length !== publicRepos
-    ? `\n\nThe index lists ${index.length} repositories; the profile reports ${publicRepos}.`
+  const found = index.length + hiddenCount;
+  const mismatch = publicRepos !== 'UNKNOWN' && found !== publicRepos
+    ? `\n\nThe index lists ${found} repositories; the profile reports ${publicRepos}.`
     : '';
   return `<details>\n<summary>${summary}</summary>\n\n${[head, rule, ...body].join('\n')}${forkLine}${mismatch}\n\n</details>`;
 }
