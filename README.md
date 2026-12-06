@@ -6,14 +6,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 73 public repositories · 12 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 74 public repositories · 12 apps shipped · last release 1 day ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
 ## Flagship: Synapse Notes
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/flagship-light.svg">
-  <img src="assets/flagship.svg" width="100%" alt="Synapse Notes v0.5.2, released 2026-12-05, 0 days ago, class KEYS">
+  <img src="assets/flagship.svg" width="100%" alt="Synapse Notes v0.5.2, released 2026-12-05, 1 day ago, class KEYS">
 </picture>
 
 A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions.
@@ -26,18 +26,18 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Kuraoke Kami](https://github.com/nodaysidle/kurakami) | [v0.2.1](https://github.com/nodaysidle/kurakami/releases/tag/v0.2.1) | 2026‑12‑05 | 0 | Linux | - |
-| [Synapse Notes](https://github.com/nodaysidle/synapse-notes) | [v0.5.2](https://github.com/nodaysidle/synapse-notes/releases/tag/v0.5.2) | 2026‑12‑05 | 0 | Android | - |
-| [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.5.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.5.0) | 2026‑12‑03 | 2 | Linux | - |
-| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.1](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1) | 2026‑12‑01 | 4 | Linux | - |
-| [nodaysrammar](https://nodaysidle-apps.vercel.app/apps/nodaysrammar/) | [v1.1.1](https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.1) | 2026‑11‑30 | 5 | Chrome | - |
-| [Kureksistant](https://nodaysidle-apps.vercel.app/apps/kurek/) | [v0.2.6](https://github.com/nodaysidle/kureksistant/releases/tag/v0.2.6) | 2026‑11‑28 | 7 | Linux | - |
-| [NeuralCanvas](https://nodaysidle-apps.vercel.app/apps/neuralcanvas/) | [v0.1.0](https://github.com/nodaysidle/neural-canvas/releases/tag/v0.1.0) | 2026‑10‑25 | 41 | Linux | - |
-| [F1 Telemetry Pro](https://nodaysidle-apps.vercel.app/apps/f1-telemetry-pro/) | web | 2026‑10‑24 | 42 | Web | [LIVE](https://f1-telemetry-pro.vercel.app) |
-| [VectorStudio](https://nodaysidle-apps.vercel.app/apps/vectorstudio/) | [v0.3.0](https://github.com/nodaysidle/no-vector-days/releases/tag/v0.3.0) | 2026‑10‑22 | 44 | Linux | - |
-| [AI Rules Builder](https://nodaysidle-apps.vercel.app/apps/ai-rules-builder/) | web | 2026‑10‑21 | 45 | Web | [LIVE](https://markdown-helper.vercel.app) |
-| [Sonora](https://nodaysidle-apps.vercel.app/apps/sonora/) | [v0.1.2](https://github.com/nodaysidle/nodaysidle-sonora/releases/tag/v0.1.2) | 2026‑10‑17 | 49 | Linux · macOS | - |
-| [Cascade](https://nodaysidle-apps.vercel.app/apps/cascade/) | [v3.1.1](https://github.com/nodaysidle/nodaysidle-cascade-v3/releases/tag/v3.1.1) | 2026‑10‑17 | 49 | Linux · macOS | - |
+| [Kuraoke Kami](https://github.com/nodaysidle/kurakami) | [v0.2.1](https://github.com/nodaysidle/kurakami/releases/tag/v0.2.1) | 2026‑12‑05 | 1 | Linux | - |
+| [Synapse Notes](https://github.com/nodaysidle/synapse-notes) | [v0.5.2](https://github.com/nodaysidle/synapse-notes/releases/tag/v0.5.2) | 2026‑12‑05 | 1 | Android | - |
+| [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.5.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.5.0) | 2026‑12‑03 | 3 | Linux | - |
+| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.1](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1) | 2026‑12‑01 | 5 | Linux | - |
+| [nodaysrammar](https://nodaysidle-apps.vercel.app/apps/nodaysrammar/) | [v1.1.1](https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.1) | 2026‑11‑30 | 6 | Chrome | - |
+| [Kureksistant](https://nodaysidle-apps.vercel.app/apps/kurek/) | [v0.2.6](https://github.com/nodaysidle/kureksistant/releases/tag/v0.2.6) | 2026‑11‑28 | 8 | Linux | - |
+| [NeuralCanvas](https://nodaysidle-apps.vercel.app/apps/neuralcanvas/) | [v0.1.0](https://github.com/nodaysidle/neural-canvas/releases/tag/v0.1.0) | 2026‑10‑25 | 42 | Linux | - |
+| [F1 Telemetry Pro](https://nodaysidle-apps.vercel.app/apps/f1-telemetry-pro/) | web | 2026‑10‑24 | 43 | Web | [LIVE](https://f1-telemetry-pro.vercel.app) |
+| [VectorStudio](https://nodaysidle-apps.vercel.app/apps/vectorstudio/) | [v0.3.0](https://github.com/nodaysidle/no-vector-days/releases/tag/v0.3.0) | 2026‑10‑22 | 45 | Linux | - |
+| [AI Rules Builder](https://nodaysidle-apps.vercel.app/apps/ai-rules-builder/) | web | 2026‑10‑21 | 46 | Web | [LIVE](https://markdown-helper.vercel.app) |
+| [Sonora](https://nodaysidle-apps.vercel.app/apps/sonora/) | [v0.1.2](https://github.com/nodaysidle/nodaysidle-sonora/releases/tag/v0.1.2) | 2026‑10‑17 | 50 | Linux · macOS | - |
+| [Cascade](https://nodaysidle-apps.vercel.app/apps/cascade/) | [v3.1.1](https://github.com/nodaysidle/nodaysidle-cascade-v3/releases/tag/v3.1.1) | 2026‑10‑17 | 50 | Linux · macOS | - |
 
 ## What leaves your machine
 
@@ -69,7 +69,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 ## Repositories
 
 <details>
-<summary>72 public repositories listed, 1 not shown: 63 own, 9 forks</summary>
+<summary>73 public repositories listed, 1 not shown: 64 own, 9 forks</summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -134,6 +134,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [scribeflowpro](https://github.com/nodaysidle/scribeflowpro) | Swift | Native macOS speech-to-text transcription app. |
 | [skill-gallery](https://github.com/nodaysidle/skill-gallery) | JavaScript | Static gallery of 119 awesome-llm-apps agent templates. Zero build step. |
 | [small-count](https://github.com/nodaysidle/small-count) | Swift | Private local-only tally counter for the macOS menu bar. |
+| [sportshub-addon](https://github.com/nodaysidle/sportshub-addon) | JavaScript | - |
 | [synapse-notes](https://github.com/nodaysidle/synapse-notes) | TypeScript | A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions. |
 | [tur-n-ing](https://github.com/nodaysidle/tur-n-ing) | Kotlin | - |
 
@@ -143,4 +144,4 @@ Forks: [awesome-ai-devtools](https://github.com/nodaysidle/awesome-ai-devtools) 
 
 ---
 
-<sub>[nodaysidle-apps.vercel.app](https://nodaysidle-apps.vercel.app) · [GitHub](https://github.com/nodaysidle) · [nodaysidle@tutanota.de](mailto:nodaysidle@tutanota.de) · rebuilt daily by CI · last build 2026-12-05</sub>
+<sub>[nodaysidle-apps.vercel.app](https://nodaysidle-apps.vercel.app) · [GitHub](https://github.com/nodaysidle) · [nodaysidle@tutanota.de](mailto:nodaysidle@tutanota.de) · rebuilt daily by CI · last build 2026-12-06</sub>
