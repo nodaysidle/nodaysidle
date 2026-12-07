@@ -6,19 +6,19 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 74 public repositories · 12 apps shipped · last release 2 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 75 public repositories · 12 apps shipped · last release 2 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
-## Flagship: Synapse Notes
+## Flagship: Kureksistant
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/flagship-light.svg">
-  <img src="assets/flagship.svg" width="100%" alt="Synapse Notes v0.5.2, released 2026-12-05, 2 days ago, class KEYS">
+  <img src="assets/flagship.svg" width="100%" alt="Kureksistant v0.2.6, released 2026-11-28, 9 days ago, class KEYS">
 </picture>
 
-A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions.
+A voice-first AI assistant daemon for Arch Linux and Hyprland. Summon it from anywhere, it answers with voice, deep-searches, and keeps its own notes.
 
-[Repository](https://github.com/nodaysidle/synapse-notes)
+[Repository](https://github.com/nodaysidle/kureksistant) · [App page](https://nodaysidle-apps.vercel.app/apps/kurek/)
 
 ## Release ledger
 
@@ -69,17 +69,17 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 ## Repositories
 
 <details>
-<summary>73 public repositories listed, 1 not shown: 64 own, 9 forks</summary>
+<summary>74 public repositories listed, 1 not shown: 65 own, 9 forks</summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
 | [audit-pull-request-target](https://github.com/nodaysidle/audit-pull-request-target) | - | Agent skill: find the GitHub Actions workflows the pull\_request\_target block will stop, and decide what to do with each |
 | [batchrename-pro](https://github.com/nodaysidle/batchrename-pro) | Rust | Local-first desktop app for fast and safe batch file renaming. |
-| [BrewLedger](https://github.com/nodaysidle/BrewLedger) | Swift | Native macOS brew log for tracking and reviewing coffee recipes. |
-| [cliprail](https://github.com/nodaysidle/cliprail) | Swift | Local text-only clipboard history for the macOS menu bar. |
-| [cursorpad](https://github.com/nodaysidle/cursorpad) | Swift | Native, ultra-fast macOS notepad with signature Cursor dark theme, sub-100ms launch, zero-latency TextKit 2 typing, and local atomic persistence. |
+| [BrewLedger](https://github.com/nodaysidle/BrewLedger) · archived | Swift | Native macOS brew log for tracking and reviewing coffee recipes. |
+| [cliprail](https://github.com/nodaysidle/cliprail) · archived | Swift | Local text-only clipboard history for the macOS menu bar. |
+| [cursorpad](https://github.com/nodaysidle/cursorpad) · archived | Swift | Native, ultra-fast macOS notepad with signature Cursor dark theme, sub-100ms launch, zero-latency TextKit 2 typing, and local atomic persistence. |
 | [CutCap](https://github.com/nodaysidle/CutCap) | C++ | Local-first video editor for Arch Linux and Omarchy |
-| [excalidays](https://github.com/nodaysidle/excalidays) | Swift | Local-first native macOS Excalidraw document app |
+| [excalidays](https://github.com/nodaysidle/excalidays) · archived | Swift | Local-first native macOS Excalidraw document app |
 | [F1-nodaysidle](https://github.com/nodaysidle/F1-nodaysidle) | TypeScript | Client-side F1 telemetry analysis and session replay on real OpenF1 data: 4-driver lap overlays, track delta maps, lift &amp; coast detection, 60 FPS scrubbing. |
 | [holdkey](https://github.com/nodaysidle/holdkey) | Rust | Global Wayland press/release &amp; push-to-talk broker over D-Bus for Hyprland, KDE, and GNOME. PipeWire mute &amp; AI voice dispatch. |
 | [kurakami](https://github.com/nodaysidle/kurakami) | C++ | Offline home karaoke machine for Omarchy / Hyprland: type a song number, sing word-by-word lyrics from your own files |
@@ -87,32 +87,32 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [levele](https://github.com/nodaysidle/levele) | TypeScript | Open-source, Canva-style design studio for the browser: templates, layers, animation, comments, live collaboration, and PNG/PDF/GIF/video export. |
 | [levele-native](https://github.com/nodaysidle/levele-native) | C++ | Native C++17 / Qt Quick 6 layered design studio for Arch Linux and Omarchy |
 | [markdown-helper](https://github.com/nodaysidle/markdown-helper) | TypeScript | Create and export AGENTS.md and Cursor rules for AI coding agents. Live demo on Vercel. |
-| [monospace-notes](https://github.com/nodaysidle/monospace-notes) | Swift | A fast, dark, keyboard-first plain-text note editor for macOS: TextKit 2, atomic saves, a ⌘F search palette, zero dependencies. |
+| [monospace-notes](https://github.com/nodaysidle/monospace-notes) · archived | Swift | A fast, dark, keyboard-first plain-text note editor for macOS: TextKit 2, atomic saves, a ⌘F search palette, zero dependencies. |
 | [neural-canvas](https://github.com/nodaysidle/neural-canvas) | Rust | GPU-accelerated sketch-to-wireframe canvas for Linux: freehand sketches to clean wireframes, style mirroring, SVG/PDF/PNG export. Rust, wgpu, Wayland. |
 | [no-vector-days](https://github.com/nodaysidle/no-vector-days) | JavaScript | Desktop vector editor for Linux: shapes, Bézier pen, layers, SVG and PNG export. Native Wayland AppImage. |
-| [nodaysidian](https://github.com/nodaysidle/nodaysidian) | Swift | Native macOS knowledge graph for Markdown notes. |
+| [nodaysidian](https://github.com/nodaysidle/nodaysidian) · archived | Swift | Native macOS knowledge graph for Markdown notes. |
 | [nodaysidle](https://github.com/nodaysidle/nodaysidle) | JavaScript | Profile README and public project index for NODAYSIDLE. |
 | [nodaysidle-apps](https://github.com/nodaysidle/nodaysidle-apps) | JavaScript | Download NODAYSIDLE apps: Cascade, Sonora, WhisperBar, Browser for Linux, and nodaysrammar \(Chrome\). |
-| [nodaysidle-browser](https://github.com/nodaysidle/nodaysidle-browser) | Swift | Focused native macOS browser for quiet, distraction-light browsing. |
+| [nodaysidle-browser](https://github.com/nodaysidle/nodaysidle-browser) · archived | Swift | Focused native macOS browser for quiet, distraction-light browsing. |
 | [nodaysidle-browser-linux](https://github.com/nodaysidle/nodaysidle-browser-linux) | QML | Native Qt 6 browser for Omarchy: Chromium engine, pure Wayland, encrypted local password vault, import from other browsers, no telemetry. |
-| [nodaysidle-cascade-v3](https://github.com/nodaysidle/nodaysidle-cascade-v3) | TypeScript | macOS app that turns one software idea into five agent-ready markdown contracts. |
+| [nodaysidle-cascade-v3](https://github.com/nodaysidle/nodaysidle-cascade-v3) · archived | TypeScript | macOS app that turns one software idea into five agent-ready markdown contracts. |
 | [nodaysidle-cascade-v4](https://github.com/nodaysidle/nodaysidle-cascade-v4) | TypeScript | Cascade V4: compile one software idea + locked preset into 5 agent-ready contracts &amp; starter kit, verified by a Claude Sonnet 5.5 review/repair/build loop. |
-| [nodaysidle-cistilka](https://github.com/nodaysidle/nodaysidle-cistilka) | Swift | Native macOS disk space analyzer for finding large files and cleaning up safely. |
-| [nodaysidle-cloudscribe](https://github.com/nodaysidle/nodaysidle-cloudscribe) | Swift | Cloud-only macOS dictation utility for fast speech-to-text capture. |
-| [nodaysidle-echocore-pro](https://github.com/nodaysidle/nodaysidle-echocore-pro) | TypeScript | - |
-| [nodaysidle-esm](https://github.com/nodaysidle/nodaysidle-esm) | JavaScript | Every Second Counts: a minimal black-and-white Chrome extension showing how much of your life is left, in real time. Offline and private. |
+| [nodaysidle-cistilka](https://github.com/nodaysidle/nodaysidle-cistilka) · archived | Swift | Native macOS disk space analyzer for finding large files and cleaning up safely. |
+| [nodaysidle-cloudscribe](https://github.com/nodaysidle/nodaysidle-cloudscribe) · archived | Swift | Cloud-only macOS dictation utility for fast speech-to-text capture. |
+| [nodaysidle-echocore-pro](https://github.com/nodaysidle/nodaysidle-echocore-pro) · archived | TypeScript | - |
+| [nodaysidle-esm](https://github.com/nodaysidle/nodaysidle-esm) · archived | JavaScript | Every Second Counts: a minimal black-and-white Chrome extension showing how much of your life is left, in real time. Offline and private. |
 | [nodaysidle-everything](https://github.com/nodaysidle/nodaysidle-everything) | Rust | Craft Anything: study a website, app, game or file and rebuild it with your own coding agent, clean-room by default |
-| [nodaysidle-flowstate](https://github.com/nodaysidle/nodaysidle-flowstate) | Swift | Adaptive macOS menu bar app for focus and work-state control. |
-| [nodaysidle-lumiere](https://github.com/nodaysidle/nodaysidle-lumiere) | Swift | Native macOS app for screenshot cleanup, annotation, and visual polish. |
+| [nodaysidle-flowstate](https://github.com/nodaysidle/nodaysidle-flowstate) · archived | Swift | Adaptive macOS menu bar app for focus and work-state control. |
+| [nodaysidle-lumiere](https://github.com/nodaysidle/nodaysidle-lumiere) · archived | Swift | Native macOS app for screenshot cleanup, annotation, and visual polish. |
 | [nodaysidle-ocr-agent](https://github.com/nodaysidle/nodaysidle-ocr-agent) | Rust | Fast Wayland Screen-Region OCR and Code Context Injector for AI coding agents and Herdr |
-| [nodaysidle-project-pages](https://github.com/nodaysidle/nodaysidle-project-pages) | JavaScript | Public showcase site for NODAYSIDLE software releases and source projects. |
-| [nodaysidle-shareguard](https://github.com/nodaysidle/nodaysidle-shareguard) | Swift | Local-first macOS privacy scanner for files before sharing. |
+| [nodaysidle-project-pages](https://github.com/nodaysidle/nodaysidle-project-pages) · archived | JavaScript | Public showcase site for NODAYSIDLE software releases and source projects. |
+| [nodaysidle-shareguard](https://github.com/nodaysidle/nodaysidle-shareguard) · archived | Swift | Local-first macOS privacy scanner for files before sharing. |
 | [nodaysidle-sonora](https://github.com/nodaysidle/nodaysidle-sonora) | Rust | Universal native desktop music player uniting Spotify, YouTube Music, and Local files. Built with Tauri v2 + Rust + React 19. |
-| [nodaysidle-voice-anywhere-v2](https://github.com/nodaysidle/nodaysidle-voice-anywhere-v2) | Kotlin | Android overlay dictation with system, local, and cloud speech input paths. |
-| [nodaysidle-vois](https://github.com/nodaysidle/nodaysidle-vois) | Swift | Native hotkey-first dictation for macOS. |
+| [nodaysidle-voice-anywhere-v2](https://github.com/nodaysidle/nodaysidle-voice-anywhere-v2) · archived | Kotlin | Android overlay dictation with system, local, and cloud speech input paths. |
+| [nodaysidle-vois](https://github.com/nodaysidle/nodaysidle-vois) · archived | Swift | Native hotkey-first dictation for macOS. |
 | [nodaysrammar](https://github.com/nodaysidle/nodaysrammar) | JavaScript | Multilingual grammar and spell checker for Chromium \(Manifest V3\): DeepSeek with your own API key, local checker as fallback, zero telemetry |
-| [nodaysrecording](https://github.com/nodaysidle/nodaysrecording) | Swift | Local-first macOS screen recorder for polished demos and tutorials. |
-| [nodaystypst](https://github.com/nodaysidle/nodaystypst) | Swift | Predictive typing assistant for selected macOS text workflows. |
+| [nodaysrecording](https://github.com/nodaysidle/nodaysrecording) · archived | Swift | Local-first macOS screen recorder for polished demos and tutorials. |
+| [nodaystypst](https://github.com/nodaysidle/nodaystypst) · archived | Swift | Predictive typing assistant for selected macOS text workflows. |
 | [novoicedays](https://github.com/nodaysidle/novoicedays) | QML | Private, local-first, system-wide push-to-talk dictation plugin for Omarchy |
 | [omarchy-theme-black-nodaysidle](https://github.com/nodaysidle/omarchy-theme-black-nodaysidle) | Shell | Strict BlackArch Linux hacker theme for Omarchy / Hyprland — pitch black, crimson laser accents, and sharp geometry. |
 | [omarchy-theme-colinmcrae-tribute](https://github.com/nodaysidle/omarchy-theme-colinmcrae-tribute) | QML | - |
@@ -126,17 +126,18 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [omarchy-theme-nodaysidle-royal-red](https://github.com/nodaysidle/omarchy-theme-nodaysidle-royal-red) | Lua | F1 pit wall telemetry and Scuderia monogram theme for Omarchy and Hyprland, tailored for 2560x1440 120Hz displays |
 | [omarchy-theme-nodaysidle-tide](https://github.com/nodaysidle/omarchy-theme-nodaysidle-tide) | Python | Calm deep-water decompression theme for Omarchy / Hyprland |
 | [omarchy-theme-nodaysidle-voidline](https://github.com/nodaysidle/omarchy-theme-nodaysidle-voidline) | Shell | True pitch OLED void and electric laser telemetry Omarchy theme for nodaysidle |
-| [openidle](https://github.com/nodaysidle/openidle) | TypeScript | - |
-| [pocket-drafts](https://github.com/nodaysidle/pocket-drafts) | Swift | Native macOS menu bar app for fast, private note capture. |
-| [Portfolio](https://github.com/nodaysidle/Portfolio) | JavaScript | Editorial static portfolio—build-time HTML, real GitHub artwork, Vercel deploy. |
-| [reverseuno](https://github.com/nodaysidle/reverseuno) | C++ | Push-to-talk dictation for Omarchy / Hyprland. Hold F8, speak, release; the text lands at your cursor. |
+| [omarchy-themes-nodaysidle](https://github.com/nodaysidle/omarchy-themes-nodaysidle) | - | All NODAYSIDLE Omarchy themes in one index — dark, restrained, deterministic. |
+| [openidle](https://github.com/nodaysidle/openidle) · archived | TypeScript | - |
+| [pocket-drafts](https://github.com/nodaysidle/pocket-drafts) · archived | Swift | Native macOS menu bar app for fast, private note capture. |
+| [Portfolio](https://github.com/nodaysidle/Portfolio) · archived | JavaScript | Editorial static portfolio—build-time HTML, real GitHub artwork, Vercel deploy. |
+| [reverseuno](https://github.com/nodaysidle/reverseuno) · archived | C++ | Push-to-talk dictation for Omarchy / Hyprland. Hold F8, speak, release; the text lands at your cursor. |
 | [scratch-pad](https://github.com/nodaysidle/scratch-pad) | C++ | One always-available note for Arch Linux and Hyprland: Tauri 2, follows the Omarchy theme and terminal font live, autosaves, no network. |
-| [scribeflowpro](https://github.com/nodaysidle/scribeflowpro) | Swift | Native macOS speech-to-text transcription app. |
-| [skill-gallery](https://github.com/nodaysidle/skill-gallery) | JavaScript | Static gallery of 119 awesome-llm-apps agent templates. Zero build step. |
-| [small-count](https://github.com/nodaysidle/small-count) | Swift | Private local-only tally counter for the macOS menu bar. |
-| [sportshub-addon](https://github.com/nodaysidle/sportshub-addon) | JavaScript | - |
+| [scribeflowpro](https://github.com/nodaysidle/scribeflowpro) · archived | Swift | Native macOS speech-to-text transcription app. |
+| [skill-gallery](https://github.com/nodaysidle/skill-gallery) · archived | JavaScript | Static gallery of 119 awesome-llm-apps agent templates. Zero build step. |
+| [small-count](https://github.com/nodaysidle/small-count) · archived | Swift | Private local-only tally counter for the macOS menu bar. |
+| [sportshub-addon](https://github.com/nodaysidle/sportshub-addon) · archived | JavaScript | - |
 | [synapse-notes](https://github.com/nodaysidle/synapse-notes) | TypeScript | A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions. |
-| [tur-n-ing](https://github.com/nodaysidle/tur-n-ing) | Kotlin | - |
+| [tur-n-ing](https://github.com/nodaysidle/tur-n-ing) · archived | Kotlin | - |
 
 Forks: [awesome-ai-devtools](https://github.com/nodaysidle/awesome-ai-devtools) · [awesome-cursorrules](https://github.com/nodaysidle/awesome-cursorrules) · [Awesome-Design-Tools](https://github.com/nodaysidle/Awesome-Design-Tools) · [awesome-spec-driven-development](https://github.com/nodaysidle/awesome-spec-driven-development) · [awesome-vibe-coding](https://github.com/nodaysidle/awesome-vibe-coding) · [awesome-wgpu](https://github.com/nodaysidle/awesome-wgpu) · [hermes-agent](https://github.com/nodaysidle/hermes-agent) · [hermes-gpt](https://github.com/nodaysidle/hermes-gpt) · [omarchy-pkgs](https://github.com/nodaysidle/omarchy-pkgs)
 
