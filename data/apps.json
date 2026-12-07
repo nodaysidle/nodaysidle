@@ -11,7 +11,6 @@
       "platform": "Android",
       "privacyClass": "KEYS",
       "telemetry": false,
-      "flagship": true,
       "order": 1
     },
     {
@@ -24,7 +23,8 @@
       "platform": "Linux",
       "privacyClass": "KEYS",
       "telemetry": false,
-      "order": 2
+      "order": 2,
+      "flagship": true
     },
     {
       "id": "browser-linux",
@@ -81,7 +81,7 @@
       "kind": "download",
       "demo": null,
       "description": "Universal native desktop music player for Spotify, YouTube Music, and local files.",
-      "platform": "Linux · macOS",
+      "platform": "Linux \u00b7 macOS",
       "privacyClass": "LOCAL",
       "telemetry": false,
       "order": 7
@@ -93,7 +93,7 @@
       "kind": "download",
       "demo": null,
       "description": "Turn one software idea into five agent-ready markdown contracts.",
-      "platform": "Linux · macOS",
+      "platform": "Linux \u00b7 macOS",
       "privacyClass": "KEYS",
       "telemetry": false,
       "order": 8
