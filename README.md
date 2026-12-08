@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 75 public repositories · 12 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 76 public repositories · 12 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
 ## Flagship: Kureksistant
@@ -69,7 +69,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 ## Repositories
 
 <details>
-<summary>74 public repositories listed, 1 not shown: 65 own, 9 forks</summary>
+<summary>75 public repositories listed, 1 not shown: 66 own, 9 forks</summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -84,6 +84,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [holdkey](https://github.com/nodaysidle/holdkey) | Rust | Global Wayland press/release &amp; push-to-talk broker over D-Bus for Hyprland, KDE, and GNOME. PipeWire mute &amp; AI voice dispatch. |
 | [kurakami](https://github.com/nodaysidle/kurakami) | C++ | Offline home karaoke machine for Omarchy / Hyprland: type a song number, sing word-by-word lyrics from your own files |
 | [kureksistant](https://github.com/nodaysidle/kureksistant) | Python | Headless voice assistant daemon for Arch Linux \(Hyprland\): middle-click C trigger, Kurek Remote Android pairing over Tailscale, Muse Memory, TypeSafe Jev decisions, your own DeepSeek and xAI keys. |
+| [kureksistant-site](https://github.com/nodaysidle/kureksistant-site) | Astro | Showcase site for Kureksistant — voice control for Hyprland. No GUI, no account, your keys. Memory that cannot drift. |
 | [levele](https://github.com/nodaysidle/levele) | TypeScript | Open-source, Canva-style design studio for the browser: templates, layers, animation, comments, live collaboration, and PNG/PDF/GIF/video export. |
 | [levele-native](https://github.com/nodaysidle/levele-native) | C++ | Native C++17 / Qt Quick 6 layered design studio for Arch Linux and Omarchy |
 | [markdown-helper](https://github.com/nodaysidle/markdown-helper) | TypeScript | Create and export AGENTS.md and Cursor rules for AI coding agents. Live demo on Vercel. |
