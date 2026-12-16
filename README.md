@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 76 public repositories · 12 apps shipped · last release 8 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 76 public repositories · 14 apps shipped · last release 8 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
 ## Flagship: Kureksistant
@@ -27,23 +27,25 @@ Every shipped app, newest release first. The gap is days since the last release;
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.6.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.6.0) | 2026‑12‑08 | 8 | Linux | - |
+| [OCR Agent](https://github.com/nodaysidle/nodaysidle-ocr-agent) | [v0.3.0](https://github.com/nodaysidle/nodaysidle-ocr-agent/releases/tag/v0.3.0) | 2026‑12‑08 | 8 | Linux | - |
 | [Kuraoke Kami](https://github.com/nodaysidle/kurakami) | [v0.2.1](https://github.com/nodaysidle/kurakami/releases/tag/v0.2.1) | 2026‑12‑05 | 11 | Linux | - |
 | [Synapse Notes](https://github.com/nodaysidle/synapse-notes) | [v0.5.2](https://github.com/nodaysidle/synapse-notes/releases/tag/v0.5.2) | 2026‑12‑05 | 11 | Android | - |
+| [NovoiceDays](https://github.com/nodaysidle/novoicedays) | [v1.0.0](https://github.com/nodaysidle/novoicedays/releases/tag/v1.0.0) | 2026‑12‑03 | 13 | Linux | - |
 | [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.1](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1) | 2026‑12‑01 | 15 | Linux | - |
 | [nodaysrammar](https://nodaysidle-apps.vercel.app/apps/nodaysrammar/) | [v1.1.1](https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.1) | 2026‑11‑30 | 16 | Chrome | - |
 | [Kureksistant](https://nodaysidle-apps.vercel.app/apps/kurek/) | [v0.2.6](https://github.com/nodaysidle/kureksistant/releases/tag/v0.2.6) | 2026‑11‑28 | 18 | Linux | - |
+| [Cascade](https://nodaysidle-apps.vercel.app/apps/cascade/) | [v4.0.0](https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/tag/v4.0.0) | 2026‑11‑10 | 36 | Linux | - |
 | [NeuralCanvas](https://nodaysidle-apps.vercel.app/apps/neuralcanvas/) | [v0.1.0](https://github.com/nodaysidle/neural-canvas/releases/tag/v0.1.0) | 2026‑10‑25 | 52 | Linux | - |
 | [F1 Telemetry Pro](https://nodaysidle-apps.vercel.app/apps/f1-telemetry-pro/) | web | 2026‑10‑24 | 53 | Web | [LIVE](https://f1-telemetry-pro.vercel.app) |
 | [VectorStudio](https://nodaysidle-apps.vercel.app/apps/vectorstudio/) | [v0.3.0](https://github.com/nodaysidle/no-vector-days/releases/tag/v0.3.0) | 2026‑10‑22 | 55 | Linux | - |
 | [AI Rules Builder](https://nodaysidle-apps.vercel.app/apps/ai-rules-builder/) | web | 2026‑10‑21 | 56 | Web | [LIVE](https://markdown-helper.vercel.app) |
 | [Sonora](https://nodaysidle-apps.vercel.app/apps/sonora/) | [v0.1.2](https://github.com/nodaysidle/nodaysidle-sonora/releases/tag/v0.1.2) | 2026‑10‑17 | 60 | Linux · macOS | - |
-| [Cascade](https://nodaysidle-apps.vercel.app/apps/cascade/) | [v3.1.1](https://github.com/nodaysidle/nodaysidle-cascade-v3/releases/tag/v3.1.1) | 2026‑10‑17 | 60 | Linux · macOS | - |
 
 ## What leaves your machine
 
 Each app appears once, in the class its repository README states.
 
-**LOCAL** stays on your machine (5) · **KEYS** cloud calls with your own keys (5) · **PUBLIC** public data only (2)
+**LOCAL** stays on your machine (5) · **KEYS** cloud calls with your own keys (7) · **PUBLIC** public data only (2)
 
 | Class | App | What it does | What leaves your machine |
 | :--- | :--- | :--- | :--- |
@@ -53,10 +55,12 @@ Each app appears once, in the class its repository README states.
 | LOCAL | [VectorStudio](https://nodaysidle-apps.vercel.app/apps/vectorstudio/)<br><sub>[Code](https://github.com/nodaysidle/no-vector-days)</sub> | A small desktop vector editor for Linux that keeps your work on your machine. | Stays on your machine. No network requests, no account. |
 | LOCAL | [Sonora](https://nodaysidle-apps.vercel.app/apps/sonora/)<br><sub>[Code](https://github.com/nodaysidle/nodaysidle-sonora)</sub> | Universal native desktop music player for Spotify, YouTube Music, and local files. | Your library stays local, with no account or telemetry. Spotify, YouTube Music and LRCLIB connect directly from your machine. |
 | KEYS | [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/)<br><sub>[Code](https://github.com/nodaysidle/nodaysidle-browser-linux)</sub> | A quiet, native browser for Omarchy (Arch, Wayland, Hyprland), on Qt 6 and QtWebEngine (Chromium). | History, cookies and saved passwords stay local, with no telemetry. The optional Ask this page and Scam check panels send page text to DeepSeek or TypeSafe, using your own keys, only when you ask. |
+| KEYS | [OCR Agent](https://github.com/nodaysidle/nodaysidle-ocr-agent)<br><sub>[Code](https://github.com/nodaysidle/nodaysidle-ocr-agent)</sub> | Select a region of the screen and get clean text or code on the clipboard. | Text recognition runs on your machine and the screenshot is never written to disk. Only if you set your own Liquid key does the recognised text, never the image, go to Liquid for cleanup. No account, no telemetry. |
 | KEYS | [Synapse Notes](https://github.com/nodaysidle/synapse-notes)<br><sub>[Code](https://github.com/nodaysidle/synapse-notes)</sub> | A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions. | Recordings and notes are stored in the app's own Supabase project. Speech goes to Mistral, the write-up to DeepSeek, questions to Anthropic, and pictures and search vectors to OpenRouter, with the keys held on that backend, never in the app. No account, no telemetry. |
+| KEYS | [NovoiceDays](https://github.com/nodaysidle/novoicedays)<br><sub>[Code](https://github.com/nodaysidle/novoicedays)</sub> | Push-to-talk dictation for Omarchy: speak, and the text is typed into the window you are in. | Using your own keys, recordings go to Mistral or Deepgram for transcription, and the optional polish step sends the transcript to Anthropic or DeepSeek. Recordings are deleted after transcription, and the history stays on your machine. No account, no telemetry. |
 | KEYS | [nodaysrammar](https://nodaysidle-apps.vercel.app/apps/nodaysrammar/)<br><sub>[Code](https://github.com/nodaysidle/nodaysrammar)</sub> | Multilingual grammar and spell checker for English, Italian, and Slovenian: DeepSeek with your own API key, local checker as fallback. | With your own DeepSeek key, the text you check goes to DeepSeek; the key stays in this browser profile. Without a key, or if DeepSeek fails, a local checker runs instead. No telemetry. Preferences use Chrome Sync. |
-| KEYS | [Kureksistant](https://nodaysidle-apps.vercel.app/apps/kurek/)<br><sub>[Code](https://github.com/nodaysidle/kureksistant)</sub> | A voice-first AI assistant daemon for Arch Linux and Hyprland. Summon it from anywhere, it answers with voice, deep-searches, and keeps its own notes. | Cloud-based, using your own keys. Voice goes to OpenRouter or Deepgram when their keys are set, requests to DeepSeek, spoken replies to xAI and screen captures to Gemini. Speech-to-text falls back to local, and the camera watcher runs on this machine. |
-| KEYS | [Cascade](https://nodaysidle-apps.vercel.app/apps/cascade/)<br><sub>[Code](https://github.com/nodaysidle/nodaysidle-cascade-v3)</sub> | Turn one software idea into five agent-ready markdown contracts. | Your idea goes to TypeSafe Jev and DeepSeek using your own keys, which stay in memory. No account, no telemetry. The rest runs locally. |
+| KEYS | [Kureksistant](https://nodaysidle-apps.vercel.app/apps/kurek/)<br><sub>[Code](https://github.com/nodaysidle/kureksistant)</sub> | A voice-first AI assistant daemon for Arch Linux and Hyprland. Summon it from anywhere, it answers with voice, deep-searches, and keeps its own notes. | Cloud-based, using your own keys. Voice goes to OpenRouter or Deepgram when their keys are set, requests to DeepSeek, spoken replies to a Grok voice (Altair) through OpenRouter, and screen captures to Gemini. The v0.2.6 download still speaks through xAI directly when an xAI key is set. Speech-to-text falls back to local, and the camera watcher runs on this machine. |
+| KEYS | [Cascade](https://nodaysidle-apps.vercel.app/apps/cascade/)<br><sub>[Code](https://github.com/nodaysidle/nodaysidle-cascade-v4)</sub> | Turn one software idea into five agent-ready markdown contracts and a starter kit. | Your idea goes to TypeSafe Jev and DeepSeek, and the generated documents and starter kit to Anthropic for review, using your own keys, which stay in memory. No account, no telemetry. |
 | PUBLIC | [F1 Telemetry Pro](https://nodaysidle-apps.vercel.app/apps/f1-telemetry-pro/)<br><sub>[Code](https://github.com/nodaysidle/F1-nodaysidle)</sub> | Formula 1 telemetry analysis and session replay in the browser, on real OpenF1 timing data. | Runs in your browser and fetches public race data from OpenF1. No account, no tracking. |
 | PUBLIC | [AI Rules Builder](https://nodaysidle-apps.vercel.app/apps/ai-rules-builder/)<br><sub>[Code](https://github.com/nodaysidle/markdown-helper)</sub> | Create, preview and share AGENTS.md and Cursor rules for AI coding agents. | Runs in your browser. Saved configs stay in localStorage, and share links carry the config in the URL. No account, no tracking. |
 
@@ -64,7 +68,7 @@ Each app appears once, in the class its repository README states.
 
 [`01 IDEA`](contracts/IDEA.md) → [`02 PRD`](contracts/PRD.md) → [`03 ARD`](contracts/ARD.md) → [`04 TRD`](contracts/TRD.md) → [`05 TASKS`](contracts/TASKS.md) + [`AGENTS.md`](contracts/AGENTS.md)
 
-One idea becomes five agent-ready contracts. Coding agents build from them. Nothing is called done until it runs live. [Cascade](https://github.com/nodaysidle/nodaysidle-cascade-v3) writes the contracts; the links above are the ones this page was built from.
+One idea becomes five agent-ready contracts. Coding agents build from them. Nothing is called done until it runs live. [Cascade](https://github.com/nodaysidle/nodaysidle-cascade-v4) writes the contracts; the links above are the ones this page was built from.
 
 ## Repositories
 
@@ -93,7 +97,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [no-vector-days](https://github.com/nodaysidle/no-vector-days) | JavaScript | Desktop vector editor for Linux: shapes, Bézier pen, layers, SVG and PNG export. Native Wayland AppImage. |
 | [nodaysidian](https://github.com/nodaysidle/nodaysidian) · archived | Swift | Native macOS knowledge graph for Markdown notes. |
 | [nodaysidle](https://github.com/nodaysidle/nodaysidle) | JavaScript | Profile README and public project index for NODAYSIDLE. |
-| [nodaysidle-apps](https://github.com/nodaysidle/nodaysidle-apps) | JavaScript | Download NODAYSIDLE apps: Cascade, Sonora, WhisperBar, Browser for Linux, and nodaysrammar \(Chrome\). |
+| [nodaysidle-apps](https://github.com/nodaysidle/nodaysidle-apps) | JavaScript | Download NODAYSIDLE apps: Kurek, Browser for Linux, Cascade, Scratch Pad, NeuralCanvas, VectorStudio, Sonora and nodaysrammar \(Chrome\). |
 | [nodaysidle-browser](https://github.com/nodaysidle/nodaysidle-browser) · archived | Swift | Focused native macOS browser for quiet, distraction-light browsing. |
 | [nodaysidle-browser-linux](https://github.com/nodaysidle/nodaysidle-browser-linux) | QML | Native Qt 6 browser for Omarchy: Chromium engine, pure Wayland, encrypted local password vault, import from other browsers, no telemetry. |
 | [nodaysidle-cascade-v3](https://github.com/nodaysidle/nodaysidle-cascade-v3) · archived | TypeScript | macOS app that turns one software idea into five agent-ready markdown contracts. |
@@ -132,7 +136,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [pocket-drafts](https://github.com/nodaysidle/pocket-drafts) · archived | Swift | Native macOS menu bar app for fast, private note capture. |
 | [Portfolio](https://github.com/nodaysidle/Portfolio) · archived | JavaScript | Editorial static portfolio—build-time HTML, real GitHub artwork, Vercel deploy. |
 | [reverseuno](https://github.com/nodaysidle/reverseuno) · archived | C++ | Push-to-talk dictation for Omarchy / Hyprland. Hold F8, speak, release; the text lands at your cursor. |
-| [scratch-pad](https://github.com/nodaysidle/scratch-pad) | C++ | One always-available note for Arch Linux and Hyprland: Tauri 2, follows the Omarchy theme and terminal font live, autosaves, no network. |
+| [scratch-pad](https://github.com/nodaysidle/scratch-pad) | C++ | One always-available note for Arch Linux and Hyprland: native C++20 and Qt 6, follows the Omarchy theme live, autosaves to plain Markdown files, no network. |
 | [scribeflowpro](https://github.com/nodaysidle/scribeflowpro) · archived | Swift | Native macOS speech-to-text transcription app. |
 | [skill-gallery](https://github.com/nodaysidle/skill-gallery) · archived | JavaScript | Static gallery of 119 awesome-llm-apps agent templates. Zero build step. |
 | [small-count](https://github.com/nodaysidle/small-count) · archived | Swift | Private local-only tally counter for the macOS menu bar. |

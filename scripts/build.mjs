@@ -323,7 +323,7 @@ ${privacyTable()}
 
 ${contractChain}
 
-One idea becomes five agent-ready contracts. Coding agents build from them. Nothing is called done until it runs live. ${link('Cascade', 'https://github.com/nodaysidle/nodaysidle-cascade-v3')} writes the contracts; the links above are the ones this page was built from.
+One idea becomes five agent-ready contracts. Coding agents build from them. Nothing is called done until it runs live. ${link('Cascade', 'https://github.com/nodaysidle/nodaysidle-cascade-v4')} writes the contracts; the links above are the ones this page was built from.
 
 ## Repositories
 

@@ -7,8 +7,10 @@
   "f1-telemetry-pro": "Runs in your browser and fetches public race data from OpenF1. No account, no tracking.",
   "browser-linux": "History, cookies and saved passwords stay local, with no telemetry. The optional Ask this page and Scam check panels send page text to DeepSeek or TypeSafe, using your own keys, only when you ask.",
   "sonora": "Your library stays local, with no account or telemetry. Spotify, YouTube Music and LRCLIB connect directly from your machine.",
-  "cascade": "Your idea goes to TypeSafe Jev and DeepSeek using your own keys, which stay in memory. No account, no telemetry. The rest runs locally.",
-  "kurek": "Cloud-based, using your own keys. Voice goes to OpenRouter or Deepgram when their keys are set, requests to DeepSeek, spoken replies to xAI and screen captures to Gemini. Speech-to-text falls back to local, and the camera watcher runs on this machine.",
+  "cascade": "Your idea goes to TypeSafe Jev and DeepSeek, and the generated documents and starter kit to Anthropic for review, using your own keys, which stay in memory. No account, no telemetry.",
+  "kurek": "Cloud-based, using your own keys. Voice goes to OpenRouter or Deepgram when their keys are set, requests to DeepSeek, spoken replies to a Grok voice (Altair) through OpenRouter, and screen captures to Gemini. The v0.2.6 download still speaks through xAI directly when an xAI key is set. Speech-to-text falls back to local, and the camera watcher runs on this machine.",
   "scratch-pad": "Stays on your machine. No network access, no account, no telemetry. The note is stored locally.",
-  "kuraoke-kami": "Stays on your machine, with no account and no telemetry. Only the optional lyrics lookups send artist, title and track length to lrclib.net."
+  "kuraoke-kami": "Stays on your machine, with no account and no telemetry. Only the optional lyrics lookups send artist, title and track length to lrclib.net.",
+  "novoicedays": "Using your own keys, recordings go to Mistral or Deepgram for transcription, and the optional polish step sends the transcript to Anthropic or DeepSeek. Recordings are deleted after transcription, and the history stays on your machine. No account, no telemetry.",
+  "ocr-agent": "Text recognition runs on your machine and the screenshot is never written to disk. Only if you set your own Liquid key does the recognised text, never the image, go to Liquid for cleanup. No account, no telemetry."
 }

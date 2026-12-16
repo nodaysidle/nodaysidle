@@ -89,11 +89,11 @@
     {
       "id": "cascade",
       "name": "Cascade",
-      "repo": "nodaysidle/nodaysidle-cascade-v3",
+      "repo": "nodaysidle/nodaysidle-cascade-v4",
       "kind": "download",
       "demo": null,
-      "description": "Turn one software idea into five agent-ready markdown contracts.",
-      "platform": "Linux \u00b7 macOS",
+      "description": "Turn one software idea into five agent-ready markdown contracts and a starter kit.",
+      "platform": "Linux",
       "privacyClass": "KEYS",
       "telemetry": false,
       "order": 8
@@ -146,6 +146,32 @@
       "privacyClass": "PUBLIC",
       "telemetry": false,
       "order": 12
+    },
+    {
+      "id": "novoicedays",
+      "name": "NovoiceDays",
+      "repo": "nodaysidle/novoicedays",
+      "kind": "download",
+      "demo": null,
+      "page": "https://github.com/nodaysidle/novoicedays",
+      "description": "Push-to-talk dictation for Omarchy: speak, and the text is typed into the window you are in.",
+      "platform": "Linux",
+      "privacyClass": "KEYS",
+      "telemetry": false,
+      "order": 13
+    },
+    {
+      "id": "ocr-agent",
+      "name": "OCR Agent",
+      "repo": "nodaysidle/nodaysidle-ocr-agent",
+      "kind": "download",
+      "demo": null,
+      "page": "https://github.com/nodaysidle/nodaysidle-ocr-agent",
+      "description": "Select a region of the screen and get clean text or code on the clipboard.",
+      "platform": "Linux",
+      "privacyClass": "KEYS",
+      "telemetry": false,
+      "order": 14
     }
   ]
 }
