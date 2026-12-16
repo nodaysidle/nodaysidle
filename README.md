@@ -99,7 +99,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [nodaysidle](https://github.com/nodaysidle/nodaysidle) | JavaScript | Profile README and public project index for NODAYSIDLE. |
 | [nodaysidle-apps](https://github.com/nodaysidle/nodaysidle-apps) | JavaScript | Download NODAYSIDLE apps: Kurek, Browser for Linux, Cascade, Scratch Pad, NeuralCanvas, VectorStudio, Sonora and nodaysrammar \(Chrome\). |
 | [nodaysidle-browser](https://github.com/nodaysidle/nodaysidle-browser) · archived | Swift | Focused native macOS browser for quiet, distraction-light browsing. |
-| [nodaysidle-browser-linux](https://github.com/nodaysidle/nodaysidle-browser-linux) | QML | Native Qt 6 browser for Omarchy: Chromium engine, pure Wayland, encrypted local password vault, import from other browsers, no telemetry. |
+| [nodaysidle-browser-linux](https://github.com/nodaysidle/nodaysidle-browser-linux) | C++ | Native Qt 6 browser for Omarchy: Chromium engine, pure Wayland, encrypted local password vault, import from other browsers, no telemetry. |
 | [nodaysidle-cascade-v3](https://github.com/nodaysidle/nodaysidle-cascade-v3) · archived | TypeScript | macOS app that turns one software idea into five agent-ready markdown contracts. |
 | [nodaysidle-cascade-v4](https://github.com/nodaysidle/nodaysidle-cascade-v4) | TypeScript | Cascade V4: compile one software idea + locked preset into 5 agent-ready contracts &amp; starter kit, verified by a Claude Sonnet 5.5 review/repair/build loop. |
 | [nodaysidle-cistilka](https://github.com/nodaysidle/nodaysidle-cistilka) · archived | Swift | Native macOS disk space analyzer for finding large files and cleaning up safely. |
