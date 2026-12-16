@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 76 public repositories · 14 apps shipped · last release 8 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 76 public repositories · 14 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
 ## Flagship: Kureksistant
@@ -26,7 +26,7 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.6.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.6.0) | 2026‑12‑08 | 8 | Linux | - |
+| [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.7.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.7.0) | 2026‑12‑16 | 0 | Linux | - |
 | [OCR Agent](https://github.com/nodaysidle/nodaysidle-ocr-agent) | [v0.3.0](https://github.com/nodaysidle/nodaysidle-ocr-agent/releases/tag/v0.3.0) | 2026‑12‑08 | 8 | Linux | - |
 | [Kuraoke Kami](https://github.com/nodaysidle/kurakami) | [v0.2.1](https://github.com/nodaysidle/kurakami/releases/tag/v0.2.1) | 2026‑12‑05 | 11 | Linux | - |
 | [Synapse Notes](https://github.com/nodaysidle/synapse-notes) | [v0.5.2](https://github.com/nodaysidle/synapse-notes/releases/tag/v0.5.2) | 2026‑12‑05 | 11 | Android | - |
