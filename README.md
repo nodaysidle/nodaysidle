@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 76 public repositories · 14 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 77 public repositories · 14 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
 ## Flagship: Kureksistant
@@ -73,7 +73,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 ## Repositories
 
 <details>
-<summary>75 public repositories listed, 1 not shown: 66 own, 9 forks</summary>
+<summary>76 public repositories listed, 1 not shown: 66 own, 10 forks</summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -144,7 +144,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [synapse-notes](https://github.com/nodaysidle/synapse-notes) | TypeScript | A voice notebook for Android. Hold to talk; each note comes back titled, summarised, tagged and illustrated, and you can ask your notes questions. |
 | [tur-n-ing](https://github.com/nodaysidle/tur-n-ing) · archived | Kotlin | - |
 
-Forks: [awesome-ai-devtools](https://github.com/nodaysidle/awesome-ai-devtools) · [awesome-cursorrules](https://github.com/nodaysidle/awesome-cursorrules) · [Awesome-Design-Tools](https://github.com/nodaysidle/Awesome-Design-Tools) · [awesome-spec-driven-development](https://github.com/nodaysidle/awesome-spec-driven-development) · [awesome-vibe-coding](https://github.com/nodaysidle/awesome-vibe-coding) · [awesome-wgpu](https://github.com/nodaysidle/awesome-wgpu) · [hermes-agent](https://github.com/nodaysidle/hermes-agent) · [hermes-gpt](https://github.com/nodaysidle/hermes-gpt) · [omarchy-pkgs](https://github.com/nodaysidle/omarchy-pkgs)
+Forks: [awesome-ai-devtools](https://github.com/nodaysidle/awesome-ai-devtools) · [awesome-cursorrules](https://github.com/nodaysidle/awesome-cursorrules) · [Awesome-Design-Tools](https://github.com/nodaysidle/Awesome-Design-Tools) · [awesome-hyprland](https://github.com/nodaysidle/awesome-hyprland) · [awesome-spec-driven-development](https://github.com/nodaysidle/awesome-spec-driven-development) · [awesome-vibe-coding](https://github.com/nodaysidle/awesome-vibe-coding) · [awesome-wgpu](https://github.com/nodaysidle/awesome-wgpu) · [hermes-agent](https://github.com/nodaysidle/hermes-agent) · [hermes-gpt](https://github.com/nodaysidle/hermes-gpt) · [omarchy-pkgs](https://github.com/nodaysidle/omarchy-pkgs)
 
 </details>
 
