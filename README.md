@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 77 public repositories · 14 apps shipped · last release 2 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 77 public repositories · 14 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
 ## Flagship: Kureksistant
@@ -26,6 +26,7 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
+| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.2](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.2) | 2026‑12‑23 | 0 | Linux | - |
 | [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.10.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.10.0) | 2026‑12‑21 | 2 | Linux | - |
 | [Kureksistant](https://nodaysidle-apps.vercel.app/apps/kurek/) | [v0.3.1](https://github.com/nodaysidle/kureksistant/releases/tag/v0.3.1) | 2026‑12‑19 | 4 | Linux | - |
 | [OCR Agent](https://github.com/nodaysidle/nodaysidle-ocr-agent) | [v0.3.1](https://github.com/nodaysidle/nodaysidle-ocr-agent/releases/tag/v0.3.1) | 2026‑12‑17 | 6 | Linux | - |
@@ -33,7 +34,6 @@ Every shipped app, newest release first. The gap is days since the last release;
 | [Kuraoke Kami](https://github.com/nodaysidle/kurakami) | [v0.2.1](https://github.com/nodaysidle/kurakami/releases/tag/v0.2.1) | 2026‑12‑05 | 18 | Linux | - |
 | [Synapse Notes](https://github.com/nodaysidle/synapse-notes) | [v0.5.2](https://github.com/nodaysidle/synapse-notes/releases/tag/v0.5.2) | 2026‑12‑05 | 18 | Android | - |
 | [NovoiceDays](https://github.com/nodaysidle/novoicedays) | [v1.0.0](https://github.com/nodaysidle/novoicedays/releases/tag/v1.0.0) | 2026‑12‑03 | 20 | Linux | - |
-| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.1](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1) | 2026‑12‑01 | 22 | Linux | - |
 | [nodaysrammar](https://nodaysidle-apps.vercel.app/apps/nodaysrammar/) | [v1.1.1](https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.1) | 2026‑11‑30 | 23 | Chrome | - |
 | [NeuralCanvas](https://nodaysidle-apps.vercel.app/apps/neuralcanvas/) | [v0.1.0](https://github.com/nodaysidle/neural-canvas/releases/tag/v0.1.0) | 2026‑10‑25 | 59 | Linux | - |
 | [F1 Telemetry Pro](https://nodaysidle-apps.vercel.app/apps/f1-telemetry-pro/) | web | 2026‑10‑24 | 60 | Web | [LIVE](https://f1-telemetry-pro.vercel.app) |
@@ -49,8 +49,8 @@ Each app appears once, in the class its repository README states.
 
 | Class | App | What it does | What leaves your machine |
 | :--- | :--- | :--- | :--- |
-| LOCAL | [Kuraoke Kami](https://github.com/nodaysidle/kurakami)<br><sub>[Code](https://github.com/nodaysidle/kurakami)</sub> | Offline home karaoke for Omarchy and Hyprland: type a song number and sing big word-by-word lyrics from your own files. | Stays on your machine, with no account and no telemetry. Only the optional lyrics lookups send artist, title and track length to lrclib.net. |
 | LOCAL | [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/)<br><sub>[Code](https://github.com/nodaysidle/scratch-pad)</sub> | One always-available note for Arch Linux and Hyprland, saved as you type. | Stays on your machine. No network access, no account, no telemetry. The note is stored locally. |
+| LOCAL | [Kuraoke Kami](https://github.com/nodaysidle/kurakami)<br><sub>[Code](https://github.com/nodaysidle/kurakami)</sub> | Offline home karaoke for Omarchy and Hyprland: type a song number and sing big word-by-word lyrics from your own files. | Stays on your machine, with no account and no telemetry. Only the optional lyrics lookups send artist, title and track length to lrclib.net. |
 | LOCAL | [NeuralCanvas](https://nodaysidle-apps.vercel.app/apps/neuralcanvas/)<br><sub>[Code](https://github.com/nodaysidle/neural-canvas)</sub> | Sketch an interface by hand and get a clean wireframe, on a GPU canvas for Linux. | Stays on your machine. No network, no account. |
 | LOCAL | [VectorStudio](https://nodaysidle-apps.vercel.app/apps/vectorstudio/)<br><sub>[Code](https://github.com/nodaysidle/no-vector-days)</sub> | A small desktop vector editor for Linux that keeps your work on your machine. | Stays on your machine. No network requests, no account. |
 | LOCAL | [Sonora](https://nodaysidle-apps.vercel.app/apps/sonora/)<br><sub>[Code](https://github.com/nodaysidle/nodaysidle-sonora)</sub> | Universal native desktop music player for Spotify, YouTube Music, and local files. | Your library stays local, with no account or telemetry. Spotify, YouTube Music and LRCLIB connect directly from your machine. |
