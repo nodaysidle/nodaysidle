@@ -114,8 +114,10 @@ A task is done only when its verification step passes live; otherwise it is UNKN
 - [x] Verify generated Markdown, screenshot assets, links and narrow layouts
       locally. Both palettes were previewed at 846 and 278 px content widths.
       A clean Node 22 build matched the frozen README and six SVGs.
-- [ ] Check the Actions run and live GitHub desktop and mobile layouts after
-      publication. These remain unverified.
+- [x] [Actions run 51575797002](https://github.com/nodaysidle/nodaysidle/actions/runs/51575797002)
+      passed for `43c71ad`. The public GitHub profile showed two aligned columns
+      at 1280 px and one at 360 px in a mobile browser. All four repository links
+      and both demo links matched the registry.
 
 ## Standing verification for every PR
 
