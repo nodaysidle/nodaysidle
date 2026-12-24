@@ -18,7 +18,7 @@
       "name": "Kureksistant",
       "showroom": {
         "order": 1,
-        "alt": "Control Hyprland by voice or keyboard. The Python assistant shows a reminder to stretch."
+        "alt": "Control Hyprland by voice or keyboard. Super + Shift + K opens the Python assistant’s prompt. The example command reads “Open the browser”."
       },
       "repo": "nodaysidle/kureksistant",
       "kind": "download",
@@ -35,7 +35,7 @@
       "name": "NODAYSIDLE Browser for Linux",
       "showroom": {
         "order": 2,
-        "alt": "Browse with a local password vault. The Qt 6 browser shows a search field and a sample login."
+        "alt": "Find any open tab with Ctrl + K. Searching for “wiki” in the Qt 6 browser matches ArchWiki and Hyprland Wiki."
       },
       "repo": "nodaysidle/nodaysidle-browser-linux",
       "kind": "download",
@@ -51,7 +51,7 @@
       "name": "Scratch Pad",
       "showroom": {
         "order": 4,
-        "alt": "A Markdown note that saves as you type. A checklist is open in the Qt 6 editor."
+        "alt": "A Markdown note that saves as you type. The Qt 6 editor shows a bike ride checklist saved to today.md."
       },
       "repo": "nodaysidle/scratch-pad",
       "kind": "download",
@@ -103,7 +103,7 @@
       "name": "Cascade",
       "showroom": {
         "order": 3,
-        "alt": "Turn ideas into specs and starter code. The Tauri workspace shows the document tabs and export controls."
+        "alt": "Turn ideas into specs and starter code. The Break Timer example shows the generated AGENTS.md stack with Tauri, Rust and TypeScript."
       },
       "repo": "nodaysidle/nodaysidle-cascade-v4",
       "kind": "download",

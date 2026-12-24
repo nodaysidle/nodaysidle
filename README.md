@@ -10,10 +10,10 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/nodaysidle/kureksistant"><img src="assets/showroom/kurek.png" width="400" alt="Kureksistant — Control Hyprland by voice or keyboard. The Python assistant shows a reminder to stretch. Open repository."></a>
-  <a href="https://github.com/nodaysidle/nodaysidle-browser-linux"><img src="assets/showroom/browser-linux.png" width="400" alt="NODAYSIDLE Browser for Linux — Browse with a local password vault. The Qt 6 browser shows a search field and a sample login. Open repository."></a>
-  <a href="https://github.com/nodaysidle/nodaysidle-cascade-v4"><img src="assets/showroom/cascade.png" width="400" alt="Cascade — Turn ideas into specs and starter code. The Tauri workspace shows the document tabs and export controls. Open repository."></a>
-  <a href="https://github.com/nodaysidle/scratch-pad"><img src="assets/showroom/scratch-pad.png" width="400" alt="Scratch Pad — A Markdown note that saves as you type. A checklist is open in the Qt 6 editor. Open repository."></a>
+  <a href="https://github.com/nodaysidle/kureksistant"><img src="assets/showroom/kurek.png" width="400" alt="Kureksistant — Control Hyprland by voice or keyboard. Super + Shift + K opens the Python assistant’s prompt. The example command reads “Open the browser”. Open repository."></a>
+  <a href="https://github.com/nodaysidle/nodaysidle-browser-linux"><img src="assets/showroom/browser-linux.png" width="400" alt="NODAYSIDLE Browser for Linux — Find any open tab with Ctrl + K. Searching for “wiki” in the Qt 6 browser matches ArchWiki and Hyprland Wiki. Open repository."></a>
+  <a href="https://github.com/nodaysidle/nodaysidle-cascade-v4"><img src="assets/showroom/cascade.png" width="400" alt="Cascade — Turn ideas into specs and starter code. The Break Timer example shows the generated AGENTS.md stack with Tauri, Rust and TypeScript. Open repository."></a>
+  <a href="https://github.com/nodaysidle/scratch-pad"><img src="assets/showroom/scratch-pad.png" width="400" alt="Scratch Pad — A Markdown note that saves as you type. The Qt 6 editor shows a bike ride checklist saved to today.md. Open repository."></a>
 </p>
 
 ## Try it in your browser

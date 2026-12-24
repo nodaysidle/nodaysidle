@@ -50,18 +50,23 @@ ledger. Each image links to its app's repository. For a new feature, commit
 the image exists before calling any APIs. Removing `showroom` from an app
 leaves its ledger and privacy entries intact.
 
-The PNGs are static 800 × 592 covers displayed at up to 400 px wide. Keep the
-title, technology and short caption readable at half size. Use a dark frame,
-a close view of the interface and sample data. Keep versions and dates out
-of the captions. Include the same information in the alt text.
+The PNGs are static 1200 × 1032 covers displayed at up to 400 × 344 px.
+The inner view is 368 × 208 display pixels. Use high-density captures or
+typeset examples from real output. Check each cover at 400 and 278 px
+wide before publishing. Keep versions and dates out of the captions.
+Include the same information in the alt text.
 
 Sources for the first four covers
 
-- Kureksistant uses the reminder prompt at 14 seconds in `docs/assets/demo.gif`.
-- Browser for Linux uses the example account in `docs/assets/passwords.png`.
-- Cascade uses the document workspace in `docs/assets/hero.png`.
-- Scratch Pad uses the app's offscreen screenshot mode with a sample Markdown
-  checklist in a temporary home directory.
+- Kureksistant pairs its keyboard shortcut with a typeset `bin/kurek-ask`
+  prompt. The example shows typed input before submission.
+- Browser for Linux uses the native `src/TabStrip.qml` and `src/TabSwitcher.qml`
+  components rendered offscreen at 4× with two sample wiki tabs.
+- Cascade uses a compact arrangement of the document tabs and export controls
+  with an excerpt from `AGENTS.md` compiled locally from
+  `tests/fixtures/tauri-break-timer.json`.
+- Scratch Pad uses the app's offscreen screenshot mode at 3× with a sample
+  Markdown checklist in a temporary home directory.
 
 The first three paths are relative to the corresponding app repositories.
 Both demos use the ledger's availability checks. A failed check keeps the

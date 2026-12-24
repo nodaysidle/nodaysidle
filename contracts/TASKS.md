@@ -119,6 +119,13 @@ A task is done only when its verification step passes live; otherwise it is UNKN
       at 1280 px and one at 360 px in a mobile browser. All four repository links
       and both demo links matched the registry.
 
+## Showroom readability
+
+- [x] Recapture the four demos with legible type at their displayed size.
+      Show tab search in Browser and replace the low-resolution Kurek frame.
+- [x] Check the proportions of the full grid at desktop and mobile widths.
+      The previews use 1200 × 1032 covers tested at 400 and 278 px wide.
+
 ## Standing verification for every PR
 
 - Build runs clean from a fresh clone after `npm ci` (`opentype.js` for font
