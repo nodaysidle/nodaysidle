@@ -36,9 +36,36 @@ silently dropped. A release older than 60 days is tagged dormant, not deleted.
 | `privacyClass` | `LOCAL`, `KEYS`, or `PUBLIC`, matching the repo README |
 | `telemetry` | False unless the app has a telemetry endpoint |
 | `flagship` | Optional, at most one app |
+| `showroom` | Optional object with a unique positive integer `order` and descriptive `alt` text |
+| `demoCaption` | Optional short invitation for a web demo. Defaults to the app description. |
 | `order` | Tie-break for equal release dates |
 
 Everything else (versions, dates, gaps, repo count, LIVE/UNKNOWN) is derived.
+
+## Software showroom
+
+The opening grid follows `showroom.order` even when new releases reorder the
+ledger. Each image links to its app's repository. For a new feature, commit
+`assets/showroom/<id>.png` alongside the registry entry. The build checks that
+the image exists before calling any APIs. Removing `showroom` from an app
+leaves its ledger and privacy entries intact.
+
+The PNGs are static 800 × 592 covers displayed at up to 400 px wide. Keep the
+title, technology and short caption readable at half size. Use a dark frame,
+a close view of the interface and sample data. Keep versions and dates out
+of the captions. Include the same information in the alt text.
+
+Sources for the first four covers
+
+- Kureksistant uses the reminder prompt at 14 seconds in `docs/assets/demo.gif`.
+- Browser for Linux uses the example account in `docs/assets/passwords.png`.
+- Cascade uses the document workspace in `docs/assets/hero.png`.
+- Scratch Pad uses the app's offscreen screenshot mode with a sample Markdown
+  checklist in a temporary home directory.
+
+The first three paths are relative to the corresponding app repositories.
+Both demos use the ledger's availability checks. A failed check keeps the
+description and shows UNKNOWN without a launch link.
 
 ## Build
 

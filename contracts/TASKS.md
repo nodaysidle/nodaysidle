@@ -106,6 +106,17 @@ A task is done only when its verification step passes live; otherwise it is UNKN
   Markdown API render checked in light and dark. Live check at 1280 px and in
   GitHub mobile: UNKNOWN until the branch is pushed and the owner checks it.
 
+## Software showroom
+
+- [x] Lead with four linked product screenshots and concise descriptions.
+- [x] Offer browser demos using the existing availability checks. Preserve
+      release, privacy and repository information below the showroom.
+- [x] Verify generated Markdown, screenshot assets, links and narrow layouts
+      locally. Both palettes were previewed at 846 and 278 px content widths.
+      A clean Node 22 build matched the frozen README and six SVGs.
+- [ ] Check the Actions run and live GitHub desktop and mobile layouts after
+      publication. These remain unverified.
+
 ## Standing verification for every PR
 
 - Build runs clean from a fresh clone after `npm ci` (`opentype.js` for font

@@ -17,11 +17,11 @@
 //   NOW=2026-12-01T06:00:00Z node scripts/build.mjs                       # frozen clock
 //   RELEASES_FILE=fixture.json APPS_FILE=site-apps.json node scripts/build.mjs  # fully offline
 
-import { readFile, writeFile } from 'node:fs/promises';
+import { access, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadFonts, writeAssets, OUTLINE_STATS } from './svg.mjs';
-import { cell, link, themedImage, repoIndexBlock } from './markdown.mjs';
+import { cell, link, themedImage, showroomBlock, demoBlock, repoIndexBlock } from './markdown.mjs';
 import { dayKey, dayNumber, isoDate } from './dates.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -40,7 +40,16 @@ const apps = registry.apps;
 if (!Array.isArray(apps) || apps.length === 0) throw new Error('data/apps.json: no apps, refusing to build.');
 const ids = apps.map((app) => app.id);
 if (new Set(ids).size !== ids.length) throw new Error('data/apps.json: duplicate app ids.');
+const showroomOrder = new Set();
 for (const app of apps) {
+  if (app.showroom) {
+    const { order, alt } = app.showroom;
+    if (!Number.isInteger(order) || order < 1 || showroomOrder.has(order) || typeof alt !== 'string' || !alt.trim()) {
+      throw new Error(`data/apps.json: ${app.id}: showroom needs a unique positive order and alt text.`);
+    }
+    showroomOrder.add(order);
+    await access(join(ROOT, 'assets/showroom', `${app.id}.png`));
+  }
   if (!CLASSES.includes(app.privacyClass)) throw new Error(`data/apps.json: ${app.id}: unknown privacyClass "${app.privacyClass}".`);
   if (!['web', 'download'].includes(app.kind)) throw new Error(`data/apps.json: ${app.id}: unknown kind "${app.kind}".`);
   if (typeof app.telemetry !== 'boolean') throw new Error(`data/apps.json: ${app.id}: telemetry must be true or false.`);
@@ -280,7 +289,7 @@ function flagshipBlock() {
   const repoUrl = `https://github.com/${row.app.repo}`;
   const when = row.releasedAt ? `${isoDate(row.releasedAt)}, ${dayWord(row.gap)} ago` : 'UNKNOWN';
   const alt = `${row.app.name} ${row.version}, released ${when}, class ${row.app.privacyClass}`;
-  return `## Flagship: ${row.app.name}
+  return `### Flagship: ${row.app.name}
 
 ${themedImage('flagship', alt)}
 
@@ -301,11 +310,22 @@ const readme = `<!--
   Every number on this page is generated. Anything unverifiable is UNKNOWN.
 -->
 
+${themedImage('masthead', `${profile.name} — ${apps.length} apps shipped`)}
+
+${showroomBlock(apps)}
+
+${demoBlock(rows)}
+
+## Release ledger
+
+<details>
+<summary>View the release chart${flagships.length ? ' and flagship timeline' : ''}</summary>
+
 ${themedImage('drum', drumAlt)}
 
 ${flagshipBlock()}
 
-## Release ledger
+</details>
 
 Every shipped app, newest release first. The gap is days since the last release; web apps count from their launch. Over 60 days reads as dormant, not deleted.
 

@@ -8,8 +8,8 @@
 import assert from 'node:assert/strict';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadFonts, drumSvg, flagshipSvg, PALETTES, OUTLINE_STATS } from './svg.mjs';
-import { escapeText, repoIndexBlock, themedImage } from './markdown.mjs';
+import { loadFonts, mastheadSvg, drumSvg, flagshipSvg, PALETTES, OUTLINE_STATS } from './svg.mjs';
+import { escapeText, repoIndexBlock, themedImage, showroomBlock, demoBlock } from './markdown.mjs';
 
 await loadFonts(join(dirname(fileURLToPath(import.meta.url)), '..'));
 
@@ -64,6 +64,7 @@ const cases = [
 ];
 for (const t of Object.values(PALETTES)) {
   for (const rows of cases) {
+    ok(mastheadSvg(ctx(rows), t), t);
     drumClear(ctx(rows), t);
     drumClear(ctx(rows, { repos: 'UNKNOWN', lastReleaseAgo: 'UNKNOWN', telemetryEndpoints: 1 }), t);
     for (const r of rows) ok(flagshipSvg(r, t), t);
@@ -131,5 +132,22 @@ assert.ok(repoIndexBlock(index.slice(1), 5, 1).includes('The index lists 3 repos
 const pic = themedImage('drum', 'a "quoted" <alt>');
 assert.ok(pic.includes('srcset="assets/drum-light.svg"') && pic.includes('src="assets/drum.svg"'), 'picture variants');
 assert.ok(pic.includes('alt="a &quot;quoted&quot; &lt;alt&gt;"'), 'alt text escaped');
+
+const feature = (id, order) => ({
+  id, name: id, repo: `studio/${id}`, showroom: { order, alt: 'A "test" <view>' },
+});
+const gallery = showroomBlock([feature('second', 2), { name: 'other' }, feature('first', 1)]);
+assert.equal((gallery.match(/<img /g) ?? []).length, 2);
+assert.ok(gallery.indexOf('first.png') < gallery.indexOf('second.png'), 'curated order');
+assert.ok(gallery.includes('href="https://github.com/studio/first"><img src="assets/showroom/first.png"'));
+assert.ok(gallery.includes('A &quot;test&quot; &lt;view&gt;'));
+assert.equal(showroomBlock([]), '');
+
+const web = { kind: 'web', name: 'Tool', demo: 'https://example.org', description: 'Try me.' };
+assert.equal(demoBlock([{ app: { ...web, kind: 'download' } }]), '');
+assert.ok(demoBlock([{ app: web, demo: 'LIVE' }]).includes('[Tool](https://example.org)** — Try me.'));
+const failed = demoBlock([{ app: { ...web, demoCaption: 'Short copy.' }, demo: 'UNKNOWN (HTTP 503)' }]);
+assert.ok(failed.includes('Tool · UNKNOWN (HTTP 503)') && failed.includes('Short copy.'));
+assert.ok(!failed.includes(web.demo), 'unverified demos remain visible without a link');
 
 console.log(`selfcheck: ${cases.length} cases × ${Object.keys(PALETTES).length} palettes, ${sweeps} collision sweeps ok, markdown ok`);

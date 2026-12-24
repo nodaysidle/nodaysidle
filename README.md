@@ -5,11 +5,33 @@
 -->
 
 <picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/masthead-light.svg">
+  <img src="assets/masthead.svg" width="100%" alt="NODAYSIDLE — 14 apps shipped">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/nodaysidle/kureksistant"><img src="assets/showroom/kurek.png" width="400" alt="Kureksistant — Control Hyprland by voice or keyboard. The Python assistant shows a reminder to stretch. Open repository."></a>
+  <a href="https://github.com/nodaysidle/nodaysidle-browser-linux"><img src="assets/showroom/browser-linux.png" width="400" alt="NODAYSIDLE Browser for Linux — Browse with a local password vault. The Qt 6 browser shows a search field and a sample login. Open repository."></a>
+  <a href="https://github.com/nodaysidle/nodaysidle-cascade-v4"><img src="assets/showroom/cascade.png" width="400" alt="Cascade — Turn ideas into specs and starter code. The Tauri workspace shows the document tabs and export controls. Open repository."></a>
+  <a href="https://github.com/nodaysidle/scratch-pad"><img src="assets/showroom/scratch-pad.png" width="400" alt="Scratch Pad — A Markdown note that saves as you type. A checklist is open in the Qt 6 editor. Open repository."></a>
+</p>
+
+## Try it in your browser
+
+- **[F1 Telemetry Pro](https://f1-telemetry-pro.vercel.app)** — Replay a race and compare drivers’ telemetry.
+- **[AI Rules Builder](https://markdown-helper.vercel.app)** — Build an AGENTS.md file or a set of Cursor rules.
+
+## Release ledger
+
+<details>
+<summary>View the release chart and flagship timeline</summary>
+
+<picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
   <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 77 public repositories · 14 apps shipped · last release 1 day ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
-## Flagship: Kureksistant
+### Flagship: Kureksistant
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/flagship-light.svg">
@@ -20,7 +42,7 @@ A voice-first AI assistant daemon for Arch Linux and Hyprland. Summon it from an
 
 [Repository](https://github.com/nodaysidle/kureksistant) · [App page](https://nodaysidle-apps.vercel.app/apps/kurek/)
 
-## Release ledger
+</details>
 
 Every shipped app, newest release first. The gap is days since the last release; web apps count from their launch. Over 60 days reads as dormant, not deleted.
 

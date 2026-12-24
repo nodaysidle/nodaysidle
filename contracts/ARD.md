@@ -7,12 +7,12 @@ data/apps.json      registry, human-maintained facts only
 data/privacy.json   one verified privacy line per app id
 data/profile.json   site URL, GitHub link, contact address
 scripts/build.mjs   deterministic generator: fetch, compute, write README.md and SVGs
-scripts/svg.mjs     SVG renderer (drum, flagship loupe; dark and light palettes; opentype.js)
-scripts/markdown.mjs Markdown fragments: escaping, <picture>, repository index
+scripts/svg.mjs     SVG renderer (masthead, drum, flagship loupe in two palettes)
+scripts/markdown.mjs Markdown fragments for images, showroom, demos and index
 scripts/dates.mjs   shared Europe/Ljubljana day-key arithmetic for build and SVGs
 .github/workflows/  daily rebuild, commit only on change, fail on degraded build
 contracts/          this Cascade chain (IDEA, PRD, ARD, TRD, TASKS, AGENTS.md)
-assets/             generated SVGs (drum, flagship, each dark and light) and bundled fonts
+assets/             generated SVGs, bundled fonts and static showroom covers
 ```
 
 ## Data flow
@@ -23,7 +23,8 @@ privacy ───┤
 profile ───┼──> scripts/build.mjs ──────────> README.md
 GitHub API ┤     ├── scripts/dates.mjs
 site apps ─┘     ├── scripts/markdown.mjs
-                 └── scripts/svg.mjs ───────> assets/drum.svg, assets/drum-light.svg
+                 └── scripts/svg.mjs ───────> assets/masthead.svg, assets/masthead-light.svg
+                                              assets/drum.svg, assets/drum-light.svg
                                               assets/flagship.svg, assets/flagship-light.svg
                                               (all committed by CI)
 ```
@@ -35,8 +36,7 @@ site apps ─┘     ├── scripts/markdown.mjs
 - Environment overrides: `NOW` (freeze the clock), `APPS_FILE` (offline site data),
   `RELEASES_FILE` (offline releases and repo count from a fixture), `GITHUB_TOKEN`
   (rate limit), `ALLOW_UNKNOWN` (degraded preview).
-- Output is `README.md` plus the generated SVG assets (`assets/drum.svg`,
-  `assets/drum-light.svg`, `assets/flagship.svg`, `assets/flagship-light.svg`). The build
+- Output is `README.md` plus the generated SVG assets listed above. The build
   writes them even on refusal, so the failure is inspectable, but exits non-zero
   so CI commits nothing.
 

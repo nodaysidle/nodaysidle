@@ -144,6 +144,29 @@ function sprocketStrip(t, width, y) {
 
 const dateAtGap = (baseDay, d) => new Date((baseDay - d) * 86_400_000).toISOString().slice(0, 10);
 
+// Miniature of the drum above the showroom. One tick per app with a known
+// release date, stacked when multiple apps shipped on the same day.
+export function mastheadSvg({ profile, rows }, t) {
+  const gaps = rows.map(r => r.gap).filter(gap => Number.isFinite(gap) && gap >= 0);
+  const days = Math.max(70, ...gaps);
+  const ticks = new Map();
+  for (const gap of gaps) {
+    const x = 432 + Math.round(390 * gap / days);
+    ticks.set(x, (ticks.get(x) ?? 0) + 1);
+  }
+  const parts = [
+    DRUM_STYLE, sprocketStrip(t, 840, 6),
+    outline(DISPLAY, profile.name, 16, 75, 64, t.text, 0.06),
+    outlineRight(MONO, `${rows.length} ${rows.length === 1 ? 'APP' : 'APPS'} SHIPPED`, 822, 85, 25, t.secondary),
+    hairlineH(t, 432, 46, 390),
+  ];
+  for (const [x, n] of ticks) {
+    parts.push(`<path stroke="${t.text}" stroke-width="2" d="M${x} 50v-${Math.min(26, 13 * n)}"/>`);
+  }
+  parts.push(`<circle class="sty" cx="432" cy="46" r="5" fill="${t.signal}"/>`);
+  return svg(t, 840, 100, parts.join('\n'));
+}
+
 export function drumSvg({ profile, repos, appsShipped, lastReleaseAgo, telemetryEndpoints, rows = [], buildDate }, t) {
   const W = 840;
   const X0 = 184;
@@ -260,7 +283,7 @@ export function drumSvg({ profile, repos, appsShipped, lastReleaseAgo, telemetry
 
   // CH-00: studio trace
   parts.push(outline(MONO, 'CH-00 STUDIO', 24, Y00 - 2, 14, t.text));
-  parts.push(outline(SANS, 'every release', 24, Y00 + 16, 13, t.secondary));
+  parts.push(outline(SANS, 'latest per app', 24, Y00 + 16, 13, t.secondary));
 
   const gapCounts = new Map();
   for (const row of rows) {
@@ -475,6 +498,7 @@ export async function writeAssets(root, ctx) {
   const flagship = ctx.rows.find(({ app }) => app.flagship);
   const files = new Map();
   for (const [theme, t] of Object.entries(PALETTES)) {
+    files.set(variantPath('masthead', theme), mastheadSvg(ctx, t));
     files.set(variantPath('drum', theme), drumSvg(ctx, t));
     if (flagship) files.set(variantPath('flagship', theme), flagshipSvg(flagship, t));
   }

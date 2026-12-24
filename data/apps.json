@@ -16,6 +16,10 @@
     {
       "id": "kurek",
       "name": "Kureksistant",
+      "showroom": {
+        "order": 1,
+        "alt": "Control Hyprland by voice or keyboard. The Python assistant shows a reminder to stretch."
+      },
       "repo": "nodaysidle/kureksistant",
       "kind": "download",
       "demo": null,
@@ -29,6 +33,10 @@
     {
       "id": "browser-linux",
       "name": "NODAYSIDLE Browser for Linux",
+      "showroom": {
+        "order": 2,
+        "alt": "Browse with a local password vault. The Qt 6 browser shows a search field and a sample login."
+      },
       "repo": "nodaysidle/nodaysidle-browser-linux",
       "kind": "download",
       "demo": null,
@@ -41,6 +49,10 @@
     {
       "id": "scratch-pad",
       "name": "Scratch Pad",
+      "showroom": {
+        "order": 4,
+        "alt": "A Markdown note that saves as you type. A checklist is open in the Qt 6 editor."
+      },
       "repo": "nodaysidle/scratch-pad",
       "kind": "download",
       "demo": null,
@@ -89,6 +101,10 @@
     {
       "id": "cascade",
       "name": "Cascade",
+      "showroom": {
+        "order": 3,
+        "alt": "Turn ideas into specs and starter code. The Tauri workspace shows the document tabs and export controls."
+      },
       "repo": "nodaysidle/nodaysidle-cascade-v4",
       "kind": "download",
       "demo": null,
@@ -126,6 +142,7 @@
     {
       "id": "f1-telemetry-pro",
       "name": "F1 Telemetry Pro",
+      "demoCaption": "Replay a race and compare drivers’ telemetry.",
       "repo": "nodaysidle/F1-nodaysidle",
       "kind": "web",
       "demo": "https://f1-telemetry-pro.vercel.app",
@@ -138,6 +155,7 @@
     {
       "id": "ai-rules-builder",
       "name": "AI Rules Builder",
+      "demoCaption": "Build an AGENTS.md file or a set of Cursor rules.",
       "repo": "nodaysidle/markdown-helper",
       "kind": "web",
       "demo": "https://markdown-helper.vercel.app",

@@ -25,7 +25,9 @@
 Constraints enforced at load time: unique `id`; `privacyClass` in
 `LOCAL | KEYS | PUBLIC`; `kind` in `download | web`; `telemetry` boolean; at most
 one `flagship`. `demo` is a URL or null. `order` breaks ties between equal release
-dates.
+dates. Optional `showroom` entries require unique positive integer `order`,
+nonempty `alt` and a matching `assets/showroom/<id>.png`. Web apps may supply a
+`demoCaption` for the demo list.
 
 ## External interfaces
 
@@ -41,9 +43,10 @@ matching the apps site. Gaps are whole days between day keys, not milliseconds.
 
 ## Output grammar
 
-README.md is assembled top to bottom: comment header, drum `<picture>`,
-flagship section with loupe `<picture>`, ledger table, privacy table, method
-chain, repository index in `<details>`, footer. Each `<picture>` has one
+The generated README opens with the masthead, linked showroom covers and
+browser demos. The ledger contains the drum and flagship loupe inside
+`<details>`, then the visible release table. The privacy table, method chain,
+collapsed repository index and footer follow. Each `<picture>` has one
 `<source media="(prefers-color-scheme: light)">` for the light file and an
 `<img width="100%">` for the dark file. Ledger dates use U+2011 non-breaking
 hyphens so narrow viewports never split a date. Ledger columns: App, Version, Released,
@@ -95,6 +98,9 @@ colors beyond the tokens.
 Every asset below is written twice: `<name>.svg` in the dark palette and
 `<name>-light.svg` in the light palette.
 
+- `assets/masthead.svg` shows the wordmark, app count and a compact strip
+  of known latest release dates. The screenshot covers are static PNG inputs
+  and preserve the original application colors in both themes.
 - Drum label placement: no label in the chart body may cross the 60-day line
   (4 px clearance) or the chart's right edge. A channel label sits right of its
   pip, else above the line to its left; if neither fits, the window widens in

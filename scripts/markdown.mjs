@@ -32,6 +32,28 @@ export function themedImage(base, alt) {
 
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
+// GitHub caps image width to the available space. Separate inline links can
+// wrap on narrow screens, unlike two columns in a Markdown table.
+export function showroomBlock(apps) {
+  const featured = apps.filter(app => app.showroom)
+    .sort((a, b) => a.showroom.order - b.showroom.order);
+  const cards = featured.map(({ id, repo, name, showroom }) => {
+    const alt = `${name} — ${showroom.alt} Open repository.`;
+    return `  <a href="https://github.com/${attr(repo)}"><img src="assets/showroom/${attr(id)}.png" width="400" alt="${attr(alt)}"></a>`;
+  });
+  return cards.length ? `<p align="center">\n${cards.join('\n')}\n</p>` : '';
+}
+
+export function demoBlock(rows) {
+  const demos = rows.filter(({ app }) => app.kind === 'web' && app.demo)
+    .sort((a, b) => a.app.order - b.app.order);
+  const items = demos.map(({ app, demo }) => {
+    const title = demo === 'LIVE' ? link(app.name, app.demo) : `${app.name} · ${demo ?? 'UNKNOWN'}`;
+    return `- **${title}** — ${app.demoCaption ?? app.description}`;
+  });
+  return items.length ? `## Try it in your browser\n\n${items.join('\n')}` : '';
+}
+
 const byName = (a, b) => a.name.toLowerCase().localeCompare(b.name.toLowerCase(), 'en') || a.name.localeCompare(b.name, 'en');
 
 // index: array of { name, url, description, language, fork, archived }, or null
