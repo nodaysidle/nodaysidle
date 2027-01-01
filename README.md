@@ -28,7 +28,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/drum-light.svg">
-  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 77 public repositories · 14 apps shipped · last release 7 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
+  <img src="assets/drum.svg" width="100%" alt="NODAYSIDLE — Independent software studio. Deterministic, privacy-first software for Linux. 77 public repositories · 14 apps shipped · last release 0 days ago · 0 telemetry endpoints. A strip chart of the days since each app's last release; the release ledger below carries the same numbers.">
 </picture>
 
 ### Flagship: Kureksistant
@@ -48,9 +48,9 @@ Every shipped app, newest release first. The gap is days since the last release;
 
 | App | Version | Released | Gap (days) | Platform | Demo |
 | :--- | :--- | :--- | ---: | :--- | :--- |
+| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.5.0](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.5.0) | 2027‑01‑01 | 0 | Linux | - |
 | [NovoiceDays](https://github.com/nodaysidle/novoicedays) | [v2.0.0](https://github.com/nodaysidle/novoicedays/releases/tag/v2.0.0) | 2026‑12‑25 | 7 | Linux | - |
 | [Kureksistant](https://nodaysidle-apps.vercel.app/apps/kurek/) | [v0.3.3](https://github.com/nodaysidle/kureksistant/releases/tag/v0.3.3) | 2026‑12‑24 | 8 | Linux | - |
-| [Scratch Pad](https://nodaysidle-apps.vercel.app/apps/scratch-pad/) | [v0.3.2](https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.2) | 2026‑12‑23 | 9 | Linux | - |
 | [NODAYSIDLE Browser for Linux](https://nodaysidle-apps.vercel.app/apps/browser-linux/) | [v0.10.0](https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.10.0) | 2026‑12‑21 | 11 | Linux | - |
 | [OCR Agent](https://github.com/nodaysidle/nodaysidle-ocr-agent) | [v0.3.1](https://github.com/nodaysidle/nodaysidle-ocr-agent/releases/tag/v0.3.1) | 2026‑12‑17 | 15 | Linux | - |
 | [Cascade](https://nodaysidle-apps.vercel.app/apps/cascade/) | [v4.0.1](https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/tag/v4.0.1) | 2026‑12‑16 | 16 | Linux | - |
