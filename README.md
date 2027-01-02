@@ -100,7 +100,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | Repository | Language | Description |
 | :--- | :--- | :--- |
 | [audit-pull-request-target](https://github.com/nodaysidle/audit-pull-request-target) | - | Agent skill: find the GitHub Actions workflows the pull\_request\_target block will stop, and decide what to do with each |
-| [batchrename-pro](https://github.com/nodaysidle/batchrename-pro) | Rust | Local-first desktop app for fast and safe batch file renaming. |
+| [batchrename-pro](https://github.com/nodaysidle/batchrename-pro) · archived | Rust | Local-first desktop app for fast and safe batch file renaming. |
 | [BrewLedger](https://github.com/nodaysidle/BrewLedger) · archived | Swift | Native macOS brew log for tracking and reviewing coffee recipes. |
 | [cliprail](https://github.com/nodaysidle/cliprail) · archived | Swift | Local text-only clipboard history for the macOS menu bar. |
 | [cursorpad](https://github.com/nodaysidle/cursorpad) · archived | Swift | Native, ultra-fast macOS notepad with signature Cursor dark theme, sub-100ms launch, zero-latency TextKit 2 typing, and local atomic persistence. |
@@ -134,7 +134,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [nodaysidle-ocr-agent](https://github.com/nodaysidle/nodaysidle-ocr-agent) | Rust | Fast Wayland Screen-Region OCR and Code Context Injector for AI coding agents and Herdr |
 | [nodaysidle-project-pages](https://github.com/nodaysidle/nodaysidle-project-pages) · archived | JavaScript | Public showcase site for NODAYSIDLE software releases and source projects. |
 | [nodaysidle-shareguard](https://github.com/nodaysidle/nodaysidle-shareguard) · archived | Swift | Local-first macOS privacy scanner for files before sharing. |
-| [nodaysidle-sonora](https://github.com/nodaysidle/nodaysidle-sonora) | Rust | Universal native desktop music player uniting Spotify, YouTube Music, and Local files. Built with Tauri v2 + Rust + React 19. |
+| [nodaysidle-sonora](https://github.com/nodaysidle/nodaysidle-sonora) · archived | Rust | Universal native desktop music player uniting Spotify, YouTube Music, and Local files. Built with Tauri v2 + Rust + React 19. |
 | [nodaysidle-voice-anywhere-v2](https://github.com/nodaysidle/nodaysidle-voice-anywhere-v2) · archived | Kotlin | Android overlay dictation with system, local, and cloud speech input paths. |
 | [nodaysidle-vois](https://github.com/nodaysidle/nodaysidle-vois) · archived | Swift | Native hotkey-first dictation for macOS. |
 | [nodaysrammar](https://github.com/nodaysidle/nodaysrammar) | JavaScript | Multilingual grammar and spell checker for Chromium \(Manifest V3\): DeepSeek with your own API key, local checker as fallback, zero telemetry |
