@@ -126,6 +126,17 @@ A task is done only when its verification step passes live; otherwise it is UNKN
 - [x] Check the proportions of the full grid at desktop and mobile widths.
       The previews use 1200 × 1032 covers tested at 400 and 278 px wide.
 
+## NovoiceDays privacy line
+
+- [ ] `data/privacy.json` key `novoicedays`: replace the v1 Mistral/Deepgram and
+      Anthropic/DeepSeek wording with the v2.0.0 OpenRouter path, verified from
+      the tagged README and `novoicedays.py`. Rebuild `README.md` from the
+      generator; do not hand-edit it. KEYS class stays.
+- Verification: `npm test` and `npm run build` succeed; the generated privacy
+      row names OpenRouter and the default Microsoft MAI Transcribe 2.5 model,
+      and no longer names Mistral or Deepgram for NovoiceDays. Live GitHub
+      render at 1280 px and in GitHub mobile: UNKNOWN until the owner checks it.
+
 ## Standing verification for every PR
 
 - Build runs clean from a fresh clone after `npm ci` (`opentype.js` for font
