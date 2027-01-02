@@ -109,8 +109,8 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [F1-nodaysidle](https://github.com/nodaysidle/F1-nodaysidle) | TypeScript | Client-side F1 telemetry analysis and session replay on real OpenF1 data: 4-driver lap overlays, track delta maps, lift &amp; coast detection, 60 FPS scrubbing. |
 | [holdkey](https://github.com/nodaysidle/holdkey) | Rust | Global Wayland press/release &amp; push-to-talk broker over D-Bus for Hyprland, KDE, and GNOME. PipeWire mute &amp; AI voice dispatch. |
 | [kurakami](https://github.com/nodaysidle/kurakami) | C++ | Offline home karaoke machine for Omarchy / Hyprland: type a song number, sing word-by-word lyrics from your own files |
-| [kureksistant](https://github.com/nodaysidle/kureksistant) | Python | Headless voice assistant daemon for Arch Linux \(Hyprland\): middle-click trigger, Kurek Remote Android pairing over Tailscale, memory that cannot drift, your own DeepSeek and OpenRouter keys. |
-| [kureksistant-site](https://github.com/nodaysidle/kureksistant-site) | Astro | Showcase site for Kureksistant — voice control for Hyprland. No GUI, no account, your keys. Memory that cannot drift. |
+| [kureksistant](https://github.com/nodaysidle/kureksistant) | Python | Headless voice assistant daemon for Arch Linux \(Hyprland\): middle-click trigger, Kurek Remote Android pairing over Tailscale, an owner-approved memory ledger, your own DeepSeek and OpenRouter keys. |
+| [kureksistant-site](https://github.com/nodaysidle/kureksistant-site) | Astro | Showcase site for Kureksistant — voice control for Hyprland. No GUI, no account, your keys. Memory changes only with your approval. |
 | [levele](https://github.com/nodaysidle/levele) | TypeScript | Open-source, Canva-style design studio for the browser: templates, layers, animation, comments, live collaboration, and PNG/PDF/GIF/video export. |
 | [levele-native](https://github.com/nodaysidle/levele-native) | C++ | Native C++17 / Qt Quick 6 layered design studio for Arch Linux and Omarchy |
 | [markdown-helper](https://github.com/nodaysidle/markdown-helper) | TypeScript | Create and export AGENTS.md and Cursor rules for AI coding agents. Live demo on Vercel. |
@@ -140,7 +140,7 @@ One idea becomes five agent-ready contracts. Coding agents build from them. Noth
 | [nodaysrammar](https://github.com/nodaysidle/nodaysrammar) | JavaScript | Multilingual grammar and spell checker for Chromium \(Manifest V3\): DeepSeek with your own API key, local checker as fallback, zero telemetry |
 | [nodaysrecording](https://github.com/nodaysidle/nodaysrecording) · archived | Swift | Local-first macOS screen recorder for polished demos and tutorials. |
 | [nodaystypst](https://github.com/nodaysidle/nodaystypst) · archived | Swift | Predictive typing assistant for selected macOS text workflows. |
-| [novoicedays](https://github.com/nodaysidle/novoicedays) | Python | Private, local-first, system-wide push-to-talk dictation plugin for Omarchy |
+| [novoicedays](https://github.com/nodaysidle/novoicedays) | Python | System-wide push-to-talk dictation for Omarchy. Your own OpenRouter key, history stays on your machine, no account, no telemetry. |
 | [omarchy-theme-black-nodaysidle](https://github.com/nodaysidle/omarchy-theme-black-nodaysidle) | Shell | Strict BlackArch Linux hacker theme for Omarchy / Hyprland — pitch black, crimson laser accents, and sharp geometry. |
 | [omarchy-theme-colinmcrae-tribute](https://github.com/nodaysidle/omarchy-theme-colinmcrae-tribute) | QML | - |
 | [omarchy-theme-nodaysidle-carbon-noir](https://github.com/nodaysidle/omarchy-theme-nodaysidle-carbon-noir) | Lua | Haute brutalism and liquid titanium theme for Omarchy and Hyprland, tailored for 2560x1440 120Hz displays |
